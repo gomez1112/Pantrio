@@ -44,6 +44,45 @@ The SwiftData container first attempts a private CloudKit-backed App Group store
 
 When adding or removing source files, update target membership in Xcode. The delivered project already contains every supplied source file in the appropriate target.
 
+## Build and launch from the command line
+
+`Scripts/build-and-launch.sh` is the small local `Build` action entry point. It boots an
+iPhone simulator, builds with Apple's `xcodebuild`, installs and launches the app with
+`simctl`, then saves a launch screenshot. From the repository root, run:
+
+```bash
+./Scripts/build-and-launch.sh
+```
+
+The defaults are the shared `Pantrio` scheme, the `iPhone 17 Pro` simulator, bundle ID
+`com.example.Pantrio`, and repository-local `DerivedData`. Override them without editing
+the script when your local setup differs:
+
+```bash
+SIMULATOR_NAME="iPad Pro 13-inch (M5)" \
+BUNDLE_ID="com.yourcompany.Pantrio" \
+./Scripts/build-and-launch.sh -seed-sample-data
+```
+
+The script's exact build and runtime sequence is:
+
+```bash
+xcrun simctl boot <simulator-udid>
+xcrun simctl bootstatus <simulator-udid> -b
+xcodebuild -project Pantrio.xcodeproj -scheme Pantrio \
+  -destination "platform=iOS Simulator,id=<simulator-udid>" \
+  -derivedDataPath DerivedData CODE_SIGNING_ALLOWED=NO build
+xcrun simctl install <simulator-udid> \
+  DerivedData/Build/Products/Debug-iphonesimulator/Pantrio.app
+xcrun simctl launch --terminate-running-process <simulator-udid> \
+  com.example.Pantrio
+xcrun simctl io <simulator-udid> screenshot \
+  ValidationResults/pantrio-launch.png
+```
+
+Any arguments after the script name are forwarded as app launch arguments. Set
+`SCREENSHOT_PATH`, `DERIVED_DATA`, or `SCHEME` to override those defaults as needed.
+
 ## Targets and scheme
 
 The project contains four native targets and one shared multiplatform scheme:
