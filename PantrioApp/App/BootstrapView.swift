@@ -5,8 +5,6 @@ import SwiftUI
 struct BootstrapView: View {
   @Environment(\.modelContext) private var modelContext
   @Environment(AppModel.self) private var appModel
-  @Query private var households: [Household]
-  @Query private var batches: [InventoryBatch]
   @AppStorage("notifications.deliveryHour") private var deliveryHour = 9
   @State private var didBootstrap = false
 
@@ -27,38 +25,31 @@ struct BootstrapView: View {
       guard appModel.startupFailureMessage == nil, !didBootstrap else { return }
       didBootstrap = true
       do {
-        #if DEBUG
-          if CommandLine.arguments.contains("-seed-sample-data") {
-            try SampleDataSeeder.seed(modelContext: modelContext)
-            WidgetRefreshService.reloadAll()
-          } else if batches.isEmpty {
-            try SampleDataSeeder.seedIfNeeded(modelContext: modelContext)
-            WidgetRefreshService.reloadAll()
-          }
-        #else
-          if CommandLine.arguments.contains("-seed-sample-data") {
-            try SampleDataSeeder.seed(modelContext: modelContext)
-            WidgetRefreshService.reloadAll()
-          } else if households.isEmpty {
-            modelContext.insert(Household())
-            try modelContext.save()
-            WidgetRefreshService.reloadAll()
-          }
-        #endif
+        if CommandLine.arguments.contains("-seed-sample-data") {
+          try SampleDataSeeder.seed(modelContext: modelContext)
+          WidgetRefreshService.reloadAll()
+        } else if try modelContext.fetch(FetchDescriptor<Household>()).isEmpty {
+          modelContext.insert(Household())
+          try modelContext.save()
+          WidgetRefreshService.reloadAll()
+        }
 
         let descriptor = FetchDescriptor<Household>()
         if let household = try modelContext.fetch(descriptor).first,
           household.notificationsEnabled
         {
+          let batchDescriptor = FetchDescriptor<InventoryBatch>()
+          let activeBatches = try modelContext.fetch(batchDescriptor).filter(\.isActive)
           try? await ExpirationNotificationService.shared.scheduleDailySummary(
-            batches: batches.map(\.snapshot),
+            batches: activeBatches.map(\.snapshot),
             reminderDays: household.defaultExpirationReminderDays,
             deliveryHour: deliveryHour
           )
         }
       } catch {
         #if DEBUG
-          appModel.persistenceMessage = "Sample data could not be loaded: \(error.localizedDescription)"
+          appModel.persistenceMessage =
+            "Startup setup could not be completed: \(error.localizedDescription)"
         #else
           // Feature-level write errors remain recoverable and are surfaced
           // where the user attempted the action.

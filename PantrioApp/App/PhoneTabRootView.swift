@@ -6,25 +6,45 @@ struct PhoneTabRootView: View {
   var body: some View {
     @Bindable var appModel = appModel
     TabView(selection: $appModel.selectedSection) {
-      NavigationStack { HomeView() }
-        .tabItem { Label(AppSection.home.title, systemImage: AppSection.home.symbolName) }
-        .tag(AppSection.home)
+      Tab(
+        AppSection.home.title,
+        systemImage: AppSection.home.symbolName,
+        value: AppSection.home
+      ) {
+        NavigationStack { HomeView() }
+      }
 
-      NavigationStack { InventoryView() }
-        .tabItem { Label(AppSection.inventory.title, systemImage: AppSection.inventory.symbolName) }
-        .tag(AppSection.inventory)
+      Tab(
+        AppSection.inventory.title,
+        systemImage: AppSection.inventory.symbolName,
+        value: AppSection.inventory
+      ) {
+        NavigationStack { InventoryView() }
+      }
 
-      NavigationStack { ShoppingView() }
-        .tabItem { Label(AppSection.shopping.title, systemImage: AppSection.shopping.symbolName) }
-        .tag(AppSection.shopping)
+      Tab(
+        AppSection.shopping.title,
+        systemImage: AppSection.shopping.symbolName,
+        value: AppSection.shopping
+      ) {
+        NavigationStack { ShoppingView() }
+      }
 
-      NavigationStack { InsightsView() }
-        .tabItem { Label(AppSection.insights.title, systemImage: AppSection.insights.symbolName) }
-        .tag(AppSection.insights)
+      Tab(
+        AppSection.insights.title,
+        systemImage: AppSection.insights.symbolName,
+        value: AppSection.insights
+      ) {
+        NavigationStack { InsightsView() }
+      }
 
-      NavigationStack { SettingsView() }
-        .tabItem { Label(AppSection.settings.title, systemImage: AppSection.settings.symbolName) }
-        .tag(AppSection.settings)
+      Tab(
+        AppSection.settings.title,
+        systemImage: AppSection.settings.symbolName,
+        value: AppSection.settings
+      ) {
+        NavigationStack { SettingsView() }
+      }
     }
   }
 }
