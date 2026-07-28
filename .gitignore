@@ -1,0 +1,25 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Distribution and local output
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+ValidationResults/
+.DS_Store
+
+# Local signing overrides
+Local.xcconfig

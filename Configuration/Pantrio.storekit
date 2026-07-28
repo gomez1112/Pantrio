@@ -1,0 +1,68 @@
+{
+  "identifier": "5D8CB1A9-6A73-4F44-92A6-59D36D0CA8B8",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "79.99",
+      "familyShareable": true,
+      "internalID": "BF331A3F-A8B5-42A9-880F-0F52457BE76E",
+      "localizations": [
+        {
+          "description": "Unlock Pantrio Pro permanently on this Apple Account.",
+          "displayName": "Pantrio Pro Lifetime",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.example.Pantrio.pro.lifetime",
+      "referenceName": "Pantrio Pro Lifetime",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": [],
+    "_timeRate": 0
+  },
+  "subscriptionGroups": [
+    {
+      "id": "E95AEF9A-A1FD-44E8-84F2-1E95FF01B88C",
+      "localizations": [
+        {
+          "customName": "Pantrio Pro",
+          "locale": "en_US"
+        }
+      ],
+      "name": "Pantrio Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "24.99",
+          "familyShareable": true,
+          "groupNumber": 1,
+          "internalID": "B169375C-370E-4522-9E44-CB79C62268B1",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Unlimited inventory, receipt review, insights, export, smart suggestions, advanced widgets, and Mac tools.",
+              "displayName": "Pantrio Pro Annual",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.example.Pantrio.pro.annual",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Pantrio Pro Annual",
+          "subscriptionGroupID": "E95AEF9A-A1FD-44E8-84F2-1E95FF01B88C",
+          "type": "RecurringSubscription",
+          "winBackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

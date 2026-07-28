@@ -1,0 +1,1634 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@" : {
+
+    },
+    "%@ · %@\n%lld inventory batch%@ created" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@\n%3$lld inventory batch%4$@ created"
+          }
+        }
+      }
+    },
+    "%@ · %@%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@%3$@"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ line item%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ line item%2$@"
+          }
+        }
+      }
+    },
+    "%@ purchases" : {
+
+    },
+    "%@ selected item%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ selected item%2$@"
+          }
+        }
+      }
+    },
+    "%@ times" : {
+
+    },
+    "%@ use soon" : {
+
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@, %@ confidence" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@, %3$@ confidence"
+          }
+        }
+      }
+    },
+    "%@, %lld percent complete" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$lld percent complete"
+          }
+        }
+      }
+    },
+    "%@, storage scan photo" : {
+
+    },
+    "%lld need review" : {
+
+    },
+    "%lld selected" : {
+
+    },
+    "%lld to review" : {
+
+    },
+    "%lld/%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "•" : {
+
+    },
+    "• %@" : {
+
+    },
+    "1 day before" : {
+
+    },
+    "3 days before" : {
+
+    },
+    "5 days before" : {
+
+    },
+    "7 days before" : {
+
+    },
+    "About" : {
+
+    },
+    "About & Support" : {
+
+    },
+    "Actions" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add ${name} to my freezer" : {
+
+    },
+    "Add ${name} to my pantry" : {
+
+    },
+    "Add ${name} to my refrigerator" : {
+
+    },
+    "Add ${name} to my shopping list" : {
+
+    },
+    "Add a missed item manually or return to capture closer photos." : {
+
+    },
+    "Add a saved date" : {
+
+    },
+    "Add an item or use a suggestion when it is helpful." : {
+
+    },
+    "Add an overview or shelf photo to create a draft inventory." : {
+
+    },
+    "Add estimated price" : {
+
+    },
+    "Add Inventory" : {
+
+    },
+    "Add item" : {
+
+    },
+    "Add Item" : {
+
+    },
+    "Add Item Manually" : {
+
+    },
+    "Add Item to Freezer" : {
+
+    },
+    "Add Item to Pantry" : {
+
+    },
+    "Add Item to Refrigerator" : {
+
+    },
+    "Add Missed Item" : {
+
+    },
+    "Add Photo" : {
+
+    },
+    "Add Photos" : {
+
+    },
+    "Add Shopping Item" : {
+
+    },
+    "Add these items to inventory" : {
+
+    },
+    "Add this item to inventory" : {
+
+    },
+    "Add to Pantry" : {
+
+    },
+    "Add to Refrigerator" : {
+
+    },
+    "Add to Shopping List" : {
+
+    },
+    "Add your first item with a name now; details can be added later." : {
+
+    },
+    "Added %@ to your freezer." : {
+
+    },
+    "Added %@ to your pantry." : {
+
+    },
+    "Added %@ to your refrigerator." : {
+
+    },
+    "Added %@ to your shopping list." : {
+
+    },
+    "Adds a food item to the household freezer." : {
+
+    },
+    "Adds a food item to the household pantry." : {
+
+    },
+    "Adds a food item to the household refrigerator." : {
+
+    },
+    "Adds an item to inventory and records its purchase price." : {
+
+    },
+    "Adds an item to Pantrio's active shopping list." : {
+
+    },
+    "Adjust Quantity" : {
+
+    },
+    "All clear" : {
+
+    },
+    "All-Time Grocery Spending" : {
+
+    },
+    "Allow camera access in Settings, or enter the barcode manually." : {
+
+    },
+    "Amount" : {
+
+    },
+    "Analysis is local and review-first." : {
+
+    },
+    "Any store" : {
+
+    },
+    "Apply Review" : {
+
+    },
+    "Apply Review only after checking the visible product and quantity." : {
+
+    },
+    "Automatic suggestions are enabled. Threshold-tracked items are added once when they become low, and duplicate active entries are avoided." : {
+
+    },
+    "Average Time to Use" : {
+
+    },
+    "Bag" : {
+
+    },
+    "Barcode" : {
+
+    },
+    "Barcode Could Not Be Used" : {
+
+    },
+    "Barcode number" : {
+
+    },
+    "Before Saving" : {
+
+    },
+    "Bottle" : {
+
+    },
+    "Box" : {
+
+    },
+    "Brand" : {
+
+    },
+    "Budget" : {
+
+    },
+    "Build" : {
+
+    },
+    "Calculated total" : {
+
+    },
+    "Camera Access Is Off" : {
+
+    },
+    "Camera access is requested only while scanning." : {
+
+    },
+    "Can" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Cancel Scan" : {
+
+    },
+    "Carton" : {
+
+    },
+    "Category" : {
+
+    },
+    "Choose a suggestion to confirm its name, quantity, and storage details." : {
+
+    },
+    "Choose Another Receipt" : {
+
+    },
+    "Choose Receipt Photo" : {
+
+    },
+    "Choose which products should become inventory batches. Discounts remain part of the purchase but are never added to inventory." : {
+
+    },
+    "Close" : {
+
+    },
+    "CloudKit could not initialize, so Pantrio is using its local App Group store. Your data remains available on this device." : {
+
+    },
+    "CloudKit sharing" : {
+
+    },
+    "Complete Shopping" : {
+
+    },
+    "Completed" : {
+
+    },
+    "Completed Items" : {
+
+    },
+    "Confirm" : {
+
+    },
+    "Confirm imported details" : {
+
+    },
+    "Confirm Known Product" : {
+
+    },
+    "Confirm Product" : {
+
+    },
+    "Consumed" : {
+
+    },
+    "Consumed value is available only when a batch had enough price information to estimate it." : {
+
+    },
+    "Continue" : {
+
+    },
+    "Convert Completed Items" : {
+
+    },
+    "Could Not Add Item" : {
+
+    },
+    "Could Not Save Purchase" : {
+
+    },
+    "Could Not Update Item" : {
+
+    },
+    "Counter" : {
+
+    },
+    "Create Structured Backup" : {
+
+    },
+    "Creates editable suggestions from the selected photos." : {
+
+    },
+    "Cup" : {
+
+    },
+    "Currency" : {
+
+    },
+    "Current" : {
+
+    },
+    "Currently tracked" : {
+
+    },
+    "Daily saved-date summary" : {
+
+    },
+    "Data" : {
+
+    },
+    "Data & Backup" : {
+
+    },
+    "Data export is included with Pantrio Pro" : {
+
+    },
+    "Data model" : {
+
+    },
+    "Date" : {
+
+    },
+    "Date type" : {
+
+    },
+    "Dates" : {
+
+    },
+    "Default storage" : {
+
+    },
+    "Defaults" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Detailed Item Entry" : {
+
+    },
+    "Detected Items" : {
+
+    },
+    "Discard" : {
+
+    },
+    "Discarded items help estimate avoidable waste. Pantrio uses neutral language and does not judge the reason." : {
+
+    },
+    "Discounts" : {
+
+    },
+    "Do more with the groceries you already track" : {
+
+    },
+    "Done" : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Duplicate Suggestion" : {
+
+    },
+    "Email Support" : {
+
+    },
+    "Enter Barcode" : {
+
+    },
+    "Enter tax and discounts as positive amounts. Discounts are subtracted from the total." : {
+
+    },
+    "Essentials" : {
+
+    },
+    "Estimated price" : {
+
+    },
+    "Estimated remaining value" : {
+
+    },
+    "Estimated Savings" : {
+
+    },
+    "Estimated subtotal" : {
+
+    },
+    "Estimated total" : {
+
+    },
+    "Exclude" : {
+
+    },
+    "Exclude All" : {
+
+    },
+    "Existing records are preserved. Records with new identifiers are added, and household preferences are updated from the backup." : {
+
+    },
+    "Export" : {
+
+    },
+    "Export Inventory CSV" : {
+
+    },
+    "Export Purchase History CSV" : {
+
+    },
+    "Export, Import & Backup" : {
+
+    },
+    "Fallback location" : {
+
+    },
+    "Filter" : {
+
+    },
+    "Filter and Sort" : {
+
+    },
+    "Find Expiring Food" : {
+
+    },
+    "Find Items Expiring Soon" : {
+
+    },
+    "Find items expiring within ${days} days" : {
+
+    },
+    "Finds active inventory batches approaching their saved dates. Saved dates are organizational estimates, not food-safety guarantees." : {
+
+    },
+    "Food Item" : {
+
+    },
+    "Food Stock" : {
+
+    },
+    "For Better Suggestions" : {
+
+    },
+    "Found %lld items with saved dates in the next %lld days. Please review each item before deciding whether to use it." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Found %1$lld items with saved dates in the next %2$lld days. Please review each item before deciding whether to use it."
+          }
+        }
+      }
+    },
+    "Freezer" : {
+
+    },
+    "Frequently Purchased" : {
+
+    },
+    "Gallon" : {
+
+    },
+    "Gram" : {
+
+    },
+    "Grid" : {
+
+    },
+    "Grocery Spending" : {
+
+    },
+    "Grocery spending over time" : {
+
+    },
+    "Group by" : {
+
+    },
+    "Grouping" : {
+
+    },
+    "History" : {
+
+    },
+    "Home" : {
+
+    },
+    "Household" : {
+
+    },
+    "Household & Defaults" : {
+
+    },
+    "Household defaults, sync, privacy, and subscription controls." : {
+
+    },
+    "Household sharing is a Pro feature" : {
+
+    },
+    "How should Pantrio save this?" : {
+
+    },
+    "I bought ${name} for ${price}" : {
+
+    },
+    "iCloud Backup" : {
+
+    },
+    "iCloud Sync Status" : {
+
+    },
+    "Import" : {
+
+    },
+    "Import Another Receipt" : {
+
+    },
+    "Import from Photos" : {
+
+    },
+    "Import merges records by stable identifier and does not erase existing data. Structured backups exclude product photos and original receipt files; confirmed fields and recognized receipt text are included." : {
+
+    },
+    "Import method" : {
+
+    },
+    "Import Receipt" : {
+
+    },
+    "Import receipts from camera, photos, files, or the shared inbox, then confirm every line before saving." : {
+
+    },
+    "Imported details always require confirmation." : {
+
+    },
+    "Imported receipts and shopping checkouts become searchable purchase history." : {
+
+    },
+    "Include" : {
+
+    },
+    "Include %@" : {
+
+    },
+    "Include All" : {
+
+    },
+    "Include in inventory" : {
+
+    },
+    "Include price" : {
+
+    },
+    "Information" : {
+
+    },
+    "Insights" : {
+
+    },
+    "Interval" : {
+
+    },
+    "Inventory" : {
+
+    },
+    "Inventory Batch" : {
+
+    },
+    "Inventory Could Not Be Updated" : {
+
+    },
+    "Inventory Details" : {
+
+    },
+    "Inventory Item" : {
+
+    },
+    "Inventory Limit" : {
+
+    },
+    "Inventory Unit" : {
+
+    },
+    "Inventory Updated" : {
+
+    },
+    "Item" : {
+
+    },
+    "Item name" : {
+
+    },
+    "Items" : {
+
+    },
+    "Items Commonly Wasted" : {
+
+    },
+    "Keep labels facing the camera and avoid showing the same item in several photos when possible." : {
+
+    },
+    "Keep original receipt" : {
+
+    },
+    "Keeping an original receipt stores it with the purchase and may sync it through your private iCloud database." : {
+
+    },
+    "Kilogram" : {
+
+    },
+    "Know what you have, what needs attention, and what groceries cost—without turning food into a judgment or a meal plan." : {
+
+    },
+    "Known products use their saved default location. Items without one use this fallback." : {
+
+    },
+    "Known products will appear here after your first save." : {
+
+    },
+    "Line total" : {
+
+    },
+    "List" : {
+
+    },
+    "List Food in a Storage Location" : {
+
+    },
+    "Lists active food in a refrigerator, freezer, pantry, counter, or other storage location." : {
+
+    },
+    "Liter" : {
+
+    },
+    "Loading purchase options…" : {
+
+    },
+    "Location" : {
+
+    },
+    "Low at" : {
+
+    },
+    "Low Stock" : {
+
+    },
+    "Low: %@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Low: %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "Manage Subscription" : {
+
+    },
+    "Mark %@ active" : {
+
+    },
+    "Mark %@ completed" : {
+
+    },
+    "Mark ${item} as consumed" : {
+
+    },
+    "Mark ${item} as finished" : {
+
+    },
+    "Mark Active" : {
+
+    },
+    "Mark Completed" : {
+
+    },
+    "Mark Consumed" : {
+
+    },
+    "Mark Discarded" : {
+
+    },
+    "Mark Item Consumed" : {
+
+    },
+    "Mark Item Finished" : {
+
+    },
+    "Marked %@ as consumed." : {
+
+    },
+    "Marked %@ as finished." : {
+
+    },
+    "Marks an active inventory batch as consumed." : {
+
+    },
+    "Marks an active inventory batch as finished and records it as consumed." : {
+
+    },
+    "Member display name" : {
+
+    },
+    "Member names are household metadata. True multi-user CloudKit sharing must be configured and tested with your production CloudKit container before it is offered to customers." : {
+
+    },
+    "Members" : {
+
+    },
+    "Merge Backup" : {
+
+    },
+    "Merge Pantrio Backup" : {
+
+    },
+    "Merge this backup?" : {
+
+    },
+    "Merge with Previous" : {
+
+    },
+    "Milliliter" : {
+
+    },
+    "Month" : {
+
+    },
+    "Monthly" : {
+
+    },
+    "More with Pantrio Pro" : {
+
+    },
+    "Most Frequently Purchased" : {
+
+    },
+    "Move" : {
+
+    },
+    "Move Inventory" : {
+
+    },
+    "Move Selected" : {
+
+    },
+    "Move to" : {
+
+    },
+    "Name" : {
+
+    },
+    "Name, brand, barcode, store…" : {
+
+    },
+    "Navigate" : {
+
+    },
+    "Needs review" : {
+
+    },
+    "New quantity" : {
+
+    },
+    "No active items are near their saved dates or below their low-stock thresholds." : {
+
+    },
+    "No countdowns, artificial scarcity, or preselected purchase. Annual subscriptions renew unless canceled through your Apple Account. The lifetime option is a one-time purchase." : {
+
+    },
+    "No grocery image is sent to an external service." : {
+
+    },
+    "No image suggestion is saved automatically. Applying the review marks this item as confirmed." : {
+
+    },
+    "No Items Suggested" : {
+
+    },
+    "No Matching Inventory" : {
+
+    },
+    "No Photos Yet" : {
+
+    },
+    "No price" : {
+
+    },
+    "No Purchase History" : {
+
+    },
+    "No recurring waste pattern has been recorded." : {
+
+    },
+    "No saved date" : {
+
+    },
+    "No StoreKit products were returned. Confirm the StoreKit configuration or App Store Connect identifiers." : {
+
+    },
+    "Note" : {
+
+    },
+    "Notes" : {
+
+    },
+    "Nothing has a saved date in the next %lld days." : {
+
+    },
+    "Nothing Urgent" : {
+
+    },
+    "Nothing will be added until you review and confirm the suggested items." : {
+
+    },
+    "Notification Settings" : {
+
+    },
+    "Notifications" : {
+
+    },
+    "Observed date" : {
+
+    },
+    "OK" : {
+
+    },
+    "Only confirmed fields and recognized text are stored. The imported document is discarded after saving." : {
+
+    },
+    "Open inventory details" : {
+
+    },
+    "Open Settings" : {
+
+    },
+    "Open Shopping List" : {
+
+    },
+    "Opened" : {
+
+    },
+    "Opens Pantrio's barcode scanner." : {
+
+    },
+    "Opens Pantrio's review-first receipt importer." : {
+
+    },
+    "Opens Pantrio's review-first visual inventory scanner." : {
+
+    },
+    "Original Receipt" : {
+
+    },
+    "Other" : {
+
+    },
+    "Ounce" : {
+
+    },
+    "Package" : {
+
+    },
+    "Pantrio" : {
+      "comment" : "The app name."
+    },
+    "Pantrio created a draft from visible evidence. Nothing is added until you confirm and save it." : {
+
+    },
+    "Pantrio identifies only what appears visible. It cannot see behind packages or inside opaque containers." : {
+
+    },
+    "Pantrio Pro" : {
+
+    },
+    "Pantrio Pro feature" : {
+
+    },
+    "Pantrio Pro Is Active" : {
+
+    },
+    "Pantrio sends one calm daily summary when several items need review. A passed saved date never automatically marks food as spoiled or unsafe." : {
+
+    },
+    "Pantrio will prepare suggestions, not make inventory changes." : {
+
+    },
+    "Pantry" : {
+
+    },
+    "Past Saved Date" : {
+
+    },
+    "Period" : {
+
+    },
+    "Photograph a pantry shelf, refrigerator drawer, or freezer section and turn visible items into reviewable inventory." : {
+
+    },
+    "Photograph one shelf at a time" : {
+
+    },
+    "Photos" : {
+
+    },
+    "Photos are held only for this scan and are not saved with inventory." : {
+
+    },
+    "Place one barcode inside the view" : {
+
+    },
+    "Planning" : {
+
+    },
+    "Platforms" : {
+
+    },
+    "Possible Existing Inventory" : {
+
+    },
+    "Possible food waste value over time" : {
+
+    },
+    "Possible waste" : {
+
+    },
+    "Possible Waste Over Time" : {
+
+    },
+    "Possible Waste Value" : {
+
+    },
+    "Pound" : {
+
+    },
+    "Preparing Camera" : {
+
+    },
+    "Presentation" : {
+
+    },
+    "Price" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Private by Design" : {
+
+    },
+    "PRO" : {
+
+    },
+    "Product" : {
+
+    },
+    "Purchase" : {
+
+    },
+    "Purchase date" : {
+
+    },
+    "Purchase frequency appears after purchase history is recorded." : {
+
+    },
+    "Purchase History" : {
+
+    },
+    "Purchase Options Unavailable" : {
+
+    },
+    "Purchase Saved" : {
+
+    },
+    "Purchase Status" : {
+
+    },
+    "Purchased" : {
+
+    },
+    "Purchased %lld times" : {
+
+    },
+    "Purchased with your Apple Account" : {
+
+    },
+    "Purchased, Consumed, and Discarded" : {
+
+    },
+    "Purchases created from manual entry, shopping, and reviewed receipts appear here." : {
+
+    },
+    "Purchases through your Apple Account" : {
+
+    },
+    "Quantity" : {
+
+    },
+    "Quantity & Location" : {
+
+    },
+    "Quantity %@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Quantity %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "Quick Add" : {
+
+    },
+    "Quick Add Item" : {
+
+    },
+    "Read the Privacy Summary" : {
+
+    },
+    "Recalculate from Included Lines" : {
+
+    },
+    "Receipt" : {
+
+    },
+    "Receipt Could Not Be Opened" : {
+
+    },
+    "Receipt images are retained only when you choose to keep them." : {
+
+    },
+    "Receipt Ledger" : {
+
+    },
+    "Receipt Needs Another Try" : {
+
+    },
+    "Receipt recognition can make mistakes. Review names, prices, quantities, and totals before saving." : {
+
+    },
+    "Receipt retention" : {
+
+    },
+    "Recently Used" : {
+
+    },
+    "Recognition" : {
+
+    },
+    "Recognition confidence" : {
+
+    },
+    "Recognition confidence describes the draft suggestion, not freshness or food safety." : {
+
+    },
+    "Recognition runs on this device. Nothing is uploaded to an external receipt service." : {
+
+    },
+    "Recognized as: %@" : {
+
+    },
+    "Recognized Receipt Text" : {
+
+    },
+    "Record a Purchased Item" : {
+
+    },
+    "Recorded %@ in %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Recorded %1$@ in %2$@."
+          }
+        }
+      }
+    },
+    "Refrigerator" : {
+
+    },
+    "Reminder timing" : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove %@" : {
+
+    },
+    "Replace Photo" : {
+
+    },
+    "Replacing changes only one compatible active batch. Pantrio never merges or removes multiple dated batches from a photo scan." : {
+
+    },
+    "Restore Purchases" : {
+
+    },
+    "Retain original image or PDF" : {
+
+    },
+    "Review" : {
+
+    },
+    "Review needed" : {
+
+    },
+    "Review Receipt" : {
+
+    },
+    "Review Suggestions" : {
+
+    },
+    "Reviewing %@ %@ on this device" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Reviewing %1$@ %2$@ on this device"
+          }
+        }
+      }
+    },
+    "Same day" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save a pantry, refrigerator, or freezer item now; add purchase, barcode, and saved-date details when useful." : {
+
+    },
+    "Save Purchase" : {
+
+    },
+    "Saved amounts do not fully reconcile. Review the receipt details." : {
+
+    },
+    "Saved date" : {
+
+    },
+    "Saved Date" : {
+
+    },
+    "Saved dates are organizational estimates and are not food-safety guarantees. Use your judgment and follow authoritative storage and safety guidance." : {
+
+    },
+    "Saved dates help organize inventory. They are not food-safety guarantees." : {
+
+    },
+    "Saved dates organize inventory and are not food-safety guarantees." : {
+
+    },
+    "Scan a Barcode" : {
+
+    },
+    "Scan a Receipt" : {
+
+    },
+    "Scan a Refrigerator or Pantry" : {
+
+    },
+    "Scan a Space" : {
+
+    },
+    "Scan another after saving" : {
+
+    },
+    "Scan Another Space" : {
+
+    },
+    "Scan Barcode" : {
+
+    },
+    "Scan Receipt" : {
+
+    },
+    "Search pantry, fridge, freezer" : {
+
+    },
+    "Select an Item" : {
+
+    },
+    "Selected" : {
+
+    },
+    "Selected Actions" : {
+
+    },
+    "Selected Photos" : {
+
+    },
+    "Selection" : {
+
+    },
+    "Serving" : {
+
+    },
+    "Set a low-stock threshold" : {
+
+    },
+    "Settings" : {
+
+    },
+    "Shared with Pantrio" : {
+
+    },
+    "Sharing" : {
+
+    },
+    "Shop" : {
+
+    },
+    "Shopping" : {
+
+    },
+    "Shopping List" : {
+
+    },
+    "Shopping List Could Not Be Updated" : {
+
+    },
+    "Show more details" : {
+
+    },
+    "Show recognized text" : {
+
+    },
+    "Sort" : {
+
+    },
+    "Source" : {
+
+    },
+    "Source photos" : {
+
+    },
+    "Spending" : {
+
+    },
+    "Spending by Category" : {
+
+    },
+    "Spending by Store" : {
+
+    },
+    "Start Over" : {
+
+    },
+    "Status" : {
+
+    },
+    "Step %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "Stock & Notes" : {
+
+    },
+    "Stock Value" : {
+
+    },
+    "Storage" : {
+
+    },
+    "Storage Is Unavailable" : {
+
+    },
+    "Storage location" : {
+
+    },
+    "Storage Location" : {
+
+    },
+    "Storage mode" : {
+
+    },
+    "Storage Scan Needs Attention" : {
+
+    },
+    "Store" : {
+
+    },
+    "Store name" : {
+
+    },
+    "Store, item, or receipt text" : {
+
+    },
+    "Structured data only" : {
+
+    },
+    "Subtotal" : {
+
+    },
+    "Suggest low-stock items automatically" : {
+
+    },
+    "Suggested from Low Stock" : {
+
+    },
+    "Suggestion" : {
+
+    },
+    "Suggestion source" : {
+
+    },
+    "Suggestions are based only on purchase history stored in this household." : {
+
+    },
+    "Suggestions from low stock and frequent purchases stay ready for checkout." : {
+
+    },
+    "Summary" : {
+
+    },
+    "Summary time" : {
+
+    },
+    "Support" : {
+
+    },
+    "System permission" : {
+
+    },
+    "Target store" : {
+
+    },
+    "Tax" : {
+
+    },
+    "The entered total differs from subtotal minus discounts plus tax." : {
+
+    },
+    "The estimate includes only items with a saved price." : {
+
+    },
+    "The original document is stored with the purchase and may sync through your private iCloud database." : {
+
+    },
+    "The original receipt is retained locally or in the household's private iCloud data." : {
+
+    },
+    "The project includes stable sharing metadata and a documented CKShare integration point. It does not pretend that a local toggle shares data with another Apple Account." : {
+
+    },
+    "The receipt will open in an editable review screen before anything is saved." : {
+
+    },
+    "The total price paid for this item." : {
+
+    },
+    "The visible quantity is an estimate." : {
+
+    },
+    "There are %lld active items in your %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "There are %1$lld active items in your %2$@."
+          }
+        }
+      }
+    },
+    "These details were previously reviewed. Apply Review after making any changes." : {
+
+    },
+    "These suggestions remain optional until automatic suggestions are enabled in Settings." : {
+
+    },
+    "This review contains %@ new batches, but the free plan has room for %@. Saving opens the Pantrio Pro options without discarding your review." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This review contains %1$@ new batches, but the free plan has room for %2$@. Saving opens the Pantrio Pro options without discarding your review."
+          }
+        }
+      }
+    },
+    "This saved date is for organization and is not a food-safety guarantee." : {
+
+    },
+    "Total" : {
+
+    },
+    "Total price" : {
+
+    },
+    "Track grocery spending, waste value, and purchase habits." : {
+
+    },
+    "Track what you have, what to buy, and what to use next." : {
+
+    },
+    "Try Again" : {
+
+    },
+    "Try changing the search or filter." : {
+
+    },
+    "Unit" : {
+
+    },
+    "Unit price" : {
+
+    },
+    "Unlimited inventory and receipt review, complete spending history, export, advanced insights, widgets, and Mac power tools." : {
+
+    },
+    "Unlock category and store breakdowns, waste trends, purchase history, and exportable insights after Pantrio has shown useful value." : {
+
+    },
+    "UPC or EAN" : {
+
+    },
+    "Updating inventory" : {
+
+    },
+    "Updating inventory…" : {
+
+    },
+    "Upgrade to Pantrio Pro" : {
+
+    },
+    "Use Soon" : {
+
+    },
+    "Use the remove button to exclude this photo." : {
+
+    },
+    "Used as visual reference during review." : {
+
+    },
+    "Value" : {
+
+    },
+    "Version" : {
+
+    },
+    "View" : {
+
+    },
+    "View Inventory" : {
+
+    },
+    "View Pantrio Pro" : {
+
+    },
+    "Visible Evidence" : {
+
+    },
+    "Visible quantity" : {
+
+    },
+    "Waste Risk" : {
+
+    },
+    "Weekly" : {
+
+    },
+    "What did you buy?" : {
+
+    },
+    "What is in my ${location}?" : {
+
+    },
+    "What should I add to the freezer?" : {
+
+    },
+    "What should I add to the pantry?" : {
+
+    },
+    "What should I add to the refrigerator?" : {
+
+    },
+    "What should I add to the shopping list?" : {
+
+    },
+    "When iCloud sync is enabled, SwiftData records are stored in your private CloudKit database. The structured backup above is an additional portable copy you control." : {
+
+    },
+    "Where are these items?" : {
+
+    },
+    "Which item is finished?" : {
+
+    },
+    "Which item was consumed?" : {
+
+    },
+    "Which storage location should I check?" : {
+
+    },
+    "Within Days" : {
+
+    },
+    "Your %@ has no active items in Pantrio." : {
+
+    },
+    "Your grocery and receipt data are not sent to an external service as part of Pantrio Pro." : {
+
+    },
+    "Your List Is Clear" : {
+
+    }
+  },
+  "version" : "1.0"
+}

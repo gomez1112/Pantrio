@@ -1,0 +1,1471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		013304BE5F850CC26937FD80 /* IntentDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D99467D1DC005320E5152EC6 /* IntentDataProvider.swift */; };
+		02ABBBBBA7353483BAFC2C2C /* StorageScanPhotoLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D52AC122361FA74DA3A68A60 /* StorageScanPhotoLoader.swift */; };
+		0404F03C1D66E3A8FF9323B8 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7569B807BFCC35FDD76389D /* PaywallView.swift */; };
+		0407A9D7D2952FBED62C0F18 /* ShoppingIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9AA1D4FA7C50F2A7A11F0D5 /* ShoppingIntents.swift */; };
+		05507C5235EBBBD5E1DC2C0E /* ReceiptImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 958880EE58DF7CFAA4E4364C /* ReceiptImportView.swift */; };
+		08273221A0FC7D21E36EDA02 /* NotificationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C78DAE8190CE82D6628100D /* NotificationSettingsView.swift */; };
+		086B366CADB883615EFF16B4 /* MoveInventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D242DBFD427F9983E6C6A3 /* MoveInventoryView.swift */; };
+		08E29548110DDA8788EF3C50 /* FoodItemEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1234B2393E16588DFE3582 /* FoodItemEntity.swift */; };
+		095DF070764C7132AF83B880 /* StorageScanFlowModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC4EB5A6EA19BC299B84657 /* StorageScanFlowModel.swift */; };
+		0E91AB4191DC8D6B366ADDF3 /* WidgetRefreshService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 155E06BC4445B2803F69E97D /* WidgetRefreshService.swift */; };
+		12CFBFF18D1358D52704DD4A /* InventoryGridCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70676E5E3E365AADCA87E887 /* InventoryGridCard.swift */; };
+		19DC44B0D01B2F29C5199EFC /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FDD29F5AF85031A16D7AFB1 /* AppConstants.swift */; };
+		1D045274F1982309F4268CA8 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30F517316E0F807FEB94D7F /* Formatters.swift */; };
+		1D87057C555DEFBB0A0A8AA1 /* ShoppingCountWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFA719AC2644263CBA4183C /* ShoppingCountWidget.swift */; };
+		1F8E47DFE4F95953DEB4899B /* CameraPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A129F40E12BE257F48E705 /* CameraPermission.swift */; };
+		21862856A45D93F3797FC78C /* InventoryRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643809C4C822EEA58D54C548 /* InventoryRow.swift */; };
+		22A4038630A9B77778174DB7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FDB4122541026BF802D39942 /* Assets.xcassets */; };
+		24021836E9B44676AFEDAD73 /* ShoppingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC2BCDC86B03225A1806DA0D /* ShoppingView.swift */; };
+		247A316DC076CBAE7B6CF652 /* StoreKitEntitlementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F31C851F33B1819E946B8B3 /* StoreKitEntitlementTests.swift */; };
+		35F44CCEC127B87207440E6B /* PurchaseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC46C908BF3A6A445D33C7D9 /* PurchaseDetailView.swift */; };
+		35F8B046A531911C64E8A6E6 /* VisionReceiptOCR.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B8618FB10F5940BC50A6791 /* VisionReceiptOCR.swift */; };
+		393C64B85B163CF935DFE8D4 /* InventoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7E0A9E363764CD613420E22 /* InventoryViewModel.swift */; };
+		3A1A030D7D6F18FD25FEEC19 /* AppleStorageImageAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A8D717D4D265BFCB0B105A /* AppleStorageImageAnalyzer.swift */; };
+		3ADC028F19C93814780760A4 /* ReceiptDocumentScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB13D57E2071ADF589AF7B0 /* ReceiptDocumentScannerView.swift */; };
+		3B0A8F975F369019E49ACE48 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 68D4CC40E0A26D257A4978AC /* PrivacyInfo.xcprivacy */; };
+		3C3C96282A1D71DBB85D5A75 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC150CB164292EBD3401571 /* SettingsView.swift */; };
+		3C495EFAE6A46939F8FAEECF /* LowStockWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7E890B83EEC1196D856DDB /* LowStockWidget.swift */; };
+		3FDA81A98941C348841BFEAE /* PantrioCore in Frameworks */ = {isa = PBXBuildFile; productRef = 0EE81C650947449D9B4083F0 /* PantrioCore */; };
+		445E8CB8FE28DAAC27254B94 /* QuantityText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0222E7D57A123F616652D486 /* QuantityText.swift */; };
+		4602D2171B86B91334115E44 /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7353713B7BFF91A4843106B /* PrivacyView.swift */; };
+		48B60A4F5639F67FFDC4C1DE /* PantrioWidgetEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E9F46F519F0B528275EA31 /* PantrioWidgetEntry.swift */; };
+		492FD6427F19834774726CF8 /* IntentEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D975278A686FA468FDCA1FE /* IntentEnums.swift */; };
+		4D35420B59E61C7933809191 /* ProductLookupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3B48261D8344B6FBBE2F7E1 /* ProductLookupService.swift */; };
+		50FA102FEA40A7F535388E22 /* PantrioBackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D853DAE4C35A728F1F66A9 /* PantrioBackupService.swift */; };
+		52DD34DC6BE7615EEE595CD0 /* InventoryBatchEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD7C719CA51D2418190F074 /* InventoryBatchEntity.swift */; };
+		5C12FA302F98AADBB63A801E /* StorageScanIntelligenceStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7D42451FF5ACE3AA6D3EEAE /* StorageScanIntelligenceStatus.swift */; };
+		5E5F9CBEA90FC1C229DE1BF7 /* StorageScanImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43C2310700D44241932CF31A /* StorageScanImportTests.swift */; };
+		5FF94C03611B4199CDD17C20 /* StorageScanError.swift in Sources */ = {isa = PBXBuildFile; fileRef = C340EC4CBC11225FE823660E /* StorageScanError.swift */; };
+		65455D81317B75C21A5A2841 /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B25D23E14E6879511DEF61AF /* InventoryView.swift */; };
+		67ACFB9F8573475CE9857934 /* InventoryWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FABCD15B0CFBDC08BD2E86D /* InventoryWriter.swift */; };
+		683B492555D0FC44B96E0F19 /* BarcodeFlowModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81E126107AC72042FC098808 /* BarcodeFlowModel.swift */; };
+		6919F2822FB1F6F41C9B454E /* QuickAddWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68E6ED1152AD39C547CABDEF /* QuickAddWidget.swift */; };
+		6A6D26A11521C41B568B1119 /* MonthlySpendingWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EBDB7EC3C23985DF638E798 /* MonthlySpendingWidget.swift */; };
+		6B9F5E97E64C7AAC9E8E0D4D /* WidgetComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E28D9F04EEB96438F5EAAD /* WidgetComponents.swift */; };
+		6BBF0A2E90A60C98AAAA4589 /* StorageImageAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9698D699E5FD0D7E61817EAE /* StorageImageAnalyzer.swift */; };
+		6C7137422ABF3CFA7D84222D /* SpendingCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8E3BC5A9813B015F2BC3EB /* SpendingCharts.swift */; };
+		6C7886A975AEDC26C33D3AD3 /* EmptyFeatureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4591F998A4952C2EB73C1BB /* EmptyFeatureView.swift */; };
+		6EC986781B8774512E6D26C6 /* ProBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140544F59A8EF8E151A8BB9E /* ProBadge.swift */; };
+		7193780078DA988752F8A7E3 /* ShoppingCheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19BA4700D88E327E652E94A4 /* ShoppingCheckoutView.swift */; };
+		738B80FB88288F8B122C7AA5 /* PantrioReceiptShare.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = E71C90507EE7525A9470A6D9 /* PantrioReceiptShare.appex */; platformFilter = ios; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		744ABE9B695F956ABB344348 /* LiveBarcodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B34BB15F8648BA36D1E6ABE7 /* LiveBarcodeScannerView.swift */; };
+		775EAF5E94DA0E4EE4084DEB /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011EAF5DE586C0B2543CFC2B /* InsightsView.swift */; };
+		7B0B607D769E33F5032C6971 /* ExpiringSoonWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF896CC21116DF5B66679D6 /* ExpiringSoonWidget.swift */; };
+		7C0328729760E75F56F41E91 /* StorageScanImagePreparer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC7064C3EAAC1B8DF90A73FA /* StorageScanImagePreparer.swift */; };
+		7C6CC409E3C6160C1C1EBD21 /* ReceiptLineReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 793C104A994368BB8C3FF49A /* ReceiptLineReviewView.swift */; };
+		7DD1D55C056D4B923E702A9E /* ReceiptShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1062BFBBE222E68B50C1D76F /* ReceiptShareViewController.swift */; };
+		7E59E237DF6FC8E2DA3E0EAA /* ReceiptPurchaseWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E8D4DBC107D0DF5F407C8C /* ReceiptPurchaseWriter.swift */; };
+		7E8228619D0CB76C2D25BB52 /* SidebarRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3381A03FA3161E085705344 /* SidebarRootView.swift */; };
+		8503A16608E46C6E5CC95A3F /* ReceiptReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABDA12C9270ACCEB2C48768B /* ReceiptReviewView.swift */; };
+		89E5F2C9253BA4E02772060E /* ManualEntryDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008358A629B3E48A14BEE0D1 /* ManualEntryDraft.swift */; };
+		8F12820677DC901C192ADF23 /* FoodSymbolView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A638B68599D5959E53B95B7 /* FoodSymbolView.swift */; };
+		8F39A84DFA383B91136C8E69 /* InventoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002FEDA2455ACE5A1B3C33D6 /* InventoryDetailView.swift */; };
+		909B842EF4B16F34C98AFEAB /* StorageScanReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A2DD6BDE418DCC910DC9E36 /* StorageScanReviewView.swift */; };
+		91D0626C603F7FAB34982C28 /* InsightsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE5A7F41C71B7C090841492 /* InsightsViewModel.swift */; };
+		92A0BD5C007023DAC5E759A5 /* SavedDateBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7F0E88C49E9A8530048491B /* SavedDateBadge.swift */; };
+		93106547D4FAEF3C3AC8C32F /* DataManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB7261BCB273BE96198668ED /* DataManagementView.swift */; };
+		96A1EB0682F0D0BF97AC91F9 /* ReceiptSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744F1869DA743B76E1844F91 /* ReceiptSource.swift */; };
+		97C66E6E73C5733E7D39D0EB /* AppSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35A3F4FE1915422C7E7359D1 /* AppSection.swift */; };
+		98988D37F9E02E81BCDCD5B9 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54744DB01D3CF9AA017C378F /* StoreManager.swift */; };
+		991CC96136911381ADF263C6 /* ReceiptProcessingModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C284B2F587C8184D386070 /* ReceiptProcessingModel.swift */; };
+		997109F095B41B0ECD364B86 /* QueryIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E6F162F7F695860AF80B85 /* QueryIntents.swift */; };
+		99DC9D3BC5D9FE377F443055 /* ShoppingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5778BD1741CC67411B47A1A8 /* ShoppingService.swift */; };
+		9A4EB6CAEBF5AD917E22F01E /* PantrioCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7768A3C2801E556DCC7E7A93 /* PantrioCore */; };
+		9F1C500110E8B030DA64592C /* BarcodeFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D45E5ECA8C4C5DE276666C8 /* BarcodeFlowView.swift */; };
+		A0EAA0425F749F2DE52C0F4C /* StorageScanCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9A6B6B00C22D2F10915517 /* StorageScanCaptureView.swift */; };
+		A23D2B555ABD85AEC68BF66A /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB5BB042DA807392AEB7EA8 /* AboutView.swift */; };
+		A4C20766C0F145C81EBEF2B6 /* HouseholdSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6244B5BF22F3D9E7CBA9143F /* HouseholdSettingsView.swift */; };
+		A61D70BF3980B539DB18C19F /* ExpirationNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CC9C4FDC3A9A6B0ACE38EC1 /* ExpirationNotificationService.swift */; };
+		AD242D948D636EE96800B036 /* PantrioCore in Frameworks */ = {isa = PBXBuildFile; productRef = 0C6E0AF59B810D9F21D5ADD8 /* PantrioCore */; };
+		AD998D232312AB264DD8E445 /* InventoryIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE732985F2F25E8BFE7B8736 /* InventoryIntents.swift */; };
+		B0CAD51708FD232BE84DF2B2 /* StorageScanInventoryWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F5BBE38BD958FC5562B1A5 /* StorageScanInventoryWriter.swift */; };
+		B213F2BE670BB86C9E8C61AD /* ExportFileDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DEFA84F08CAB1A7D3B9FD6D /* ExportFileDocument.swift */; };
+		B40754147F2BA6EF1594E47E /* StoragePhotoCameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C18411083D6C13A30B1B69 /* StoragePhotoCameraPicker.swift */; };
+		B7CEA160CB96C480CB8AC6D3 /* NotificationSettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 259D482455ABD08E46BA97D0 /* NotificationSettingsModel.swift */; };
+		B88225CD123AB5636677961C /* WidgetDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADB9F019FE9944BA9F38688E /* WidgetDataProvider.swift */; };
+		B899C7F3BC838BF55583784E /* InventoryAdjustmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1BCF1F927A71E3A9F07A0A4 /* InventoryAdjustmentView.swift */; };
+		B8BD4E84B70C1599EF2D683B /* PantrioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B53163051C2E46C3C44B010C /* PantrioApp.swift */; };
+		B967A59777935AB12DB2F0D5 /* PhoneTabRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94C1C77B5242DF8C754FC2F8 /* PhoneTabRootView.swift */; };
+		BC39D0C0163DA0EFDA1C73C5 /* ManualEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31FF3069B43F6C0B2F598032 /* ManualEntryView.swift */; };
+		BD7DCDBF2B3D4E81296F6D0E /* SectionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F50B7063BD75B33CB21CB59 /* SectionCard.swift */; };
+		C4A4251932D89079897ACF85 /* BootstrapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27934FDE750EDB4F1BF0F684 /* BootstrapView.swift */; };
+		C54F488FE2294D84B9FB081D /* MetricCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A534D3E655996F184DEF3EB /* MetricCard.swift */; };
+		C5659270DDEA34B6BEC48659 /* VisionStorageEvidenceExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E9FE6B9A4D0B9315170304 /* VisionStorageEvidenceExtractor.swift */; };
+		C6FC70C0EB987450A7DB67BD /* PantrioWidgets.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 4C47665D1BA4105DF9684DC4 /* PantrioWidgets.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CBF2649E891C369BF7C6B07F /* ReceiptFileLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DCD09526097377A58504426 /* ReceiptFileLoader.swift */; };
+		CC84BFDE3019212000CC80D3 /* PantryInterfaceVariations.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC84BFDD3019212000CC80D3 /* PantryInterfaceVariations.swift */; };
+		CC84BFE03019222700CC80D3 /* PantrioTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC84BFDF3019222700CC80D3 /* PantrioTheme.swift */; };
+		D1CF241A9487E1709F7DA00D /* AppEntityIdentityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E14AC54F8BD920715A814C7 /* AppEntityIdentityTests.swift */; };
+		D605389EE25C3030742F6528 /* BarcodeHistoryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D8C405E7F0620FD8ED3A0A /* BarcodeHistoryService.swift */; };
+		D6985A1BBDB877040733FE11 /* InventoryTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE4E9A547614C0E7BDB4AA8C /* InventoryTableView.swift */; };
+		D6D5D66D89153EC92D1AE291 /* PantrioWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0811ECCC351B7C7338547CD /* PantrioWidgetBundle.swift */; };
+		D7A3FBA7B849C3A975F6B1FC /* InventoryMutationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A169852C9AF8F528FC9E453 /* InventoryMutationService.swift */; };
+		D8FE1E2078C80C73BA9E6220 /* NavigationIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD840FD9BA81F97421075178 /* NavigationIntents.swift */; };
+		DE6F5F9B3CF8C7AA2CB908A2 /* StorageScanCandidateRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174E3F32F63FC59AB647D894 /* StorageScanCandidateRow.swift */; };
+		DEEB20734AE64A22C59E011E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A2E2820A1E33537F5EEA05F5 /* Localizable.xcstrings */; };
+		DF16DE40D6721474A7D49516 /* Pantrio.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 3459A9D1F731CCDBBBD62147 /* Pantrio.storekit */; };
+		DFDBE64DCDEDDE0DAD4041CC /* StorageScanCompletedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 819D0B36BF69B5F24C0CBD6A /* StorageScanCompletedView.swift */; };
+		E145B21B36C7F5BF786F2826 /* ReceiptImagePreparer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D657A6B359E16A6202A2FF90 /* ReceiptImagePreparer.swift */; };
+		E43C3C8FA9BC7016747E8CB5 /* PantrioShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F290B7C5B071547499C335F /* PantrioShortcuts.swift */; };
+		E6B7123FAB95EEF8A2D01FF3 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B39884F7D0D54273DFF08787 /* RootView.swift */; };
+		E836FB078F5CDDABD7A164E3 /* PreviewData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41CAC7F17811F7B4475B4C30 /* PreviewData.swift */; };
+		E8C3C911A05FD8137D01E124 /* InventoryActionsMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40125BBA1D5B121DE831E5B /* InventoryActionsMenu.swift */; };
+		ECB90DB780D2ABD0D120578D /* ReceiptReviewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A38009896DC3A2F8BDD1B023 /* ReceiptReviewState.swift */; };
+		EF32AA0CD05A7FC336A53DA9 /* PurchaseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1D9D74813970297EF1E16CF /* PurchaseListView.swift */; };
+		F250B7F691A757E12829376B /* StorageScanPhotoThumbnail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DC9313AD2D72DDB7B4750F5 /* StorageScanPhotoThumbnail.swift */; };
+		F33F7903DDC59625CAF42CBE /* StorageScanCandidateEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB77CC513A60DA145DECFFDC /* StorageScanCandidateEditor.swift */; };
+		F5CA0644FFA4BCDAACB798CC /* ShoppingItemEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8193171933DCF5FAE745A8A2 /* ShoppingItemEditorView.swift */; };
+		F69413A651162F681A939202 /* PantrioCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E77CEDBCB113031EBFA8543 /* PantrioCommands.swift */; };
+		F6A6FBDC4D699992AE9F0982 /* StorageScanProcessingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A36D21B58801EB8798BAE82 /* StorageScanProcessingView.swift */; };
+		F73955AF3FCC9248ED839398 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7D50163867A45F04B2FDD1 /* AppModel.swift */; };
+		F931F43ADE6ADCA0255D91CF /* StorageScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4327156F1A9054642B6BE023 /* StorageScanView.swift */; };
+		FBE668249A07333E8FB7B1F0 /* PantrioCore in Frameworks */ = {isa = PBXBuildFile; productRef = 00A8A3C258A73CDAA728A5D0 /* PantrioCore */; };
+		FD063F5143DAAC3D7AF798FD /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE23E8F0EC71AAD054B5C610 /* HomeView.swift */; };
+		FD68747B587CA34E931C3E41 /* SwiftDataModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760321B8F0B80CA0AF45CBBB /* SwiftDataModelTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		11809352A555BC659DD7F622 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29C7B681C8D62CBAC94D51C0;
+			remoteInfo = Pantrio;
+		};
+		3A502082B595063AF04B10B8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A6609CC8685B17F5F513A3B;
+			remoteInfo = PantrioReceiptShare;
+		};
+		E4E12A57622824EF09A3BD10 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A5A0AA9F4FB5BC8D9254438A;
+			remoteInfo = PantrioWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		13C906AACD273E0C001C3F1F /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C6FC70C0EB987450A7DB67BD /* PantrioWidgets.appex in Embed App Extensions */,
+				738B80FB88288F8B122C7AA5 /* PantrioReceiptShare.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		002FEDA2455ACE5A1B3C33D6 /* InventoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryDetailView.swift; sourceTree = "<group>"; };
+		008358A629B3E48A14BEE0D1 /* ManualEntryDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEntryDraft.swift; sourceTree = "<group>"; };
+		011EAF5DE586C0B2543CFC2B /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		0222E7D57A123F616652D486 /* QuantityText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuantityText.swift; sourceTree = "<group>"; };
+		02E6F162F7F695860AF80B85 /* QueryIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueryIntents.swift; sourceTree = "<group>"; };
+		0EBDB7EC3C23985DF638E798 /* MonthlySpendingWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthlySpendingWidget.swift; sourceTree = "<group>"; };
+		0F7D50163867A45F04B2FDD1 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		1062BFBBE222E68B50C1D76F /* ReceiptShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptShareViewController.swift; sourceTree = "<group>"; };
+		140544F59A8EF8E151A8BB9E /* ProBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProBadge.swift; sourceTree = "<group>"; };
+		155E06BC4445B2803F69E97D /* WidgetRefreshService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRefreshService.swift; sourceTree = "<group>"; };
+		174E3F32F63FC59AB647D894 /* StorageScanCandidateRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanCandidateRow.swift; sourceTree = "<group>"; };
+		19BA4700D88E327E652E94A4 /* ShoppingCheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingCheckoutView.swift; sourceTree = "<group>"; };
+		1B432703207E59925EEE1F36 /* PantrioReceiptShare.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PantrioReceiptShare.entitlements; sourceTree = "<group>"; };
+		1EFA719AC2644263CBA4183C /* ShoppingCountWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingCountWidget.swift; sourceTree = "<group>"; };
+		1F31C851F33B1819E946B8B3 /* StoreKitEntitlementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitEntitlementTests.swift; sourceTree = "<group>"; };
+		259D482455ABD08E46BA97D0 /* NotificationSettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettingsModel.swift; sourceTree = "<group>"; };
+		27934FDE750EDB4F1BF0F684 /* BootstrapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BootstrapView.swift; sourceTree = "<group>"; };
+		27F5BBE38BD958FC5562B1A5 /* StorageScanInventoryWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanInventoryWriter.swift; sourceTree = "<group>"; };
+		2963330FC78122D13E79E0B2 /* PantrioWidgets-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "PantrioWidgets-macOS.entitlements"; sourceTree = "<group>"; };
+		2A169852C9AF8F528FC9E453 /* InventoryMutationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryMutationService.swift; sourceTree = "<group>"; };
+		2A2DD6BDE418DCC910DC9E36 /* StorageScanReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanReviewView.swift; sourceTree = "<group>"; };
+		2D45E5ECA8C4C5DE276666C8 /* BarcodeFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeFlowView.swift; sourceTree = "<group>"; };
+		2FABCD15B0CFBDC08BD2E86D /* InventoryWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryWriter.swift; sourceTree = "<group>"; };
+		31FF3069B43F6C0B2F598032 /* ManualEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEntryView.swift; sourceTree = "<group>"; };
+		3459A9D1F731CCDBBBD62147 /* Pantrio.storekit */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Pantrio.storekit; sourceTree = "<group>"; };
+		35A3F4FE1915422C7E7359D1 /* AppSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSection.swift; sourceTree = "<group>"; };
+		3A638B68599D5959E53B95B7 /* FoodSymbolView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodSymbolView.swift; sourceTree = "<group>"; };
+		3AC150CB164292EBD3401571 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3AD7C719CA51D2418190F074 /* InventoryBatchEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryBatchEntity.swift; sourceTree = "<group>"; };
+		41CAC7F17811F7B4475B4C30 /* PreviewData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewData.swift; sourceTree = "<group>"; };
+		4327156F1A9054642B6BE023 /* StorageScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanView.swift; sourceTree = "<group>"; };
+		43C2310700D44241932CF31A /* StorageScanImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanImportTests.swift; sourceTree = "<group>"; };
+		45C18411083D6C13A30B1B69 /* StoragePhotoCameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoragePhotoCameraPicker.swift; sourceTree = "<group>"; };
+		4C47665D1BA4105DF9684DC4 /* PantrioWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PantrioWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CF896CC21116DF5B66679D6 /* ExpiringSoonWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpiringSoonWidget.swift; sourceTree = "<group>"; };
+		50E8D4DBC107D0DF5F407C8C /* ReceiptPurchaseWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptPurchaseWriter.swift; sourceTree = "<group>"; };
+		53D853DAE4C35A728F1F66A9 /* PantrioBackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantrioBackupService.swift; sourceTree = "<group>"; };
+		53E28D9F04EEB96438F5EAAD /* WidgetComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetComponents.swift; sourceTree = "<group>"; };
+		5434AB1D205F1C5EB8A49037 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		54744DB01D3CF9AA017C378F /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
+		55A129F40E12BE257F48E705 /* CameraPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPermission.swift; sourceTree = "<group>"; };
+		5778BD1741CC67411B47A1A8 /* ShoppingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingService.swift; sourceTree = "<group>"; };
+		5F9A6B6B00C22D2F10915517 /* StorageScanCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanCaptureView.swift; sourceTree = "<group>"; };
+		6244B5BF22F3D9E7CBA9143F /* HouseholdSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseholdSettingsView.swift; sourceTree = "<group>"; };
+		62D8C405E7F0620FD8ED3A0A /* BarcodeHistoryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeHistoryService.swift; sourceTree = "<group>"; };
+		640D420C9955F3F84D2C8243 /* PantrioWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PantrioWidgets.entitlements; sourceTree = "<group>"; };
+		643809C4C822EEA58D54C548 /* InventoryRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryRow.swift; sourceTree = "<group>"; };
+		68D4CC40E0A26D257A4978AC /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		68E6ED1152AD39C547CABDEF /* QuickAddWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddWidget.swift; sourceTree = "<group>"; };
+		6A534D3E655996F184DEF3EB /* MetricCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricCard.swift; sourceTree = "<group>"; };
+		6B8618FB10F5940BC50A6791 /* VisionReceiptOCR.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionReceiptOCR.swift; sourceTree = "<group>"; };
+		6CC9C4FDC3A9A6B0ACE38EC1 /* ExpirationNotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpirationNotificationService.swift; sourceTree = "<group>"; };
+		6D975278A686FA468FDCA1FE /* IntentEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentEnums.swift; sourceTree = "<group>"; };
+		6DEFA84F08CAB1A7D3B9FD6D /* ExportFileDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportFileDocument.swift; sourceTree = "<group>"; };
+		6E14AC54F8BD920715A814C7 /* AppEntityIdentityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEntityIdentityTests.swift; sourceTree = "<group>"; };
+		6EE5A7F41C71B7C090841492 /* InsightsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsViewModel.swift; sourceTree = "<group>"; };
+		6EF52CF3D5631E5F16D6B4B4 /* Pantrio.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Pantrio.entitlements; sourceTree = "<group>"; };
+		6F50B7063BD75B33CB21CB59 /* SectionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionCard.swift; sourceTree = "<group>"; };
+		70676E5E3E365AADCA87E887 /* InventoryGridCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryGridCard.swift; sourceTree = "<group>"; };
+		744F1869DA743B76E1844F91 /* ReceiptSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptSource.swift; sourceTree = "<group>"; };
+		74C284B2F587C8184D386070 /* ReceiptProcessingModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptProcessingModel.swift; sourceTree = "<group>"; };
+		760321B8F0B80CA0AF45CBBB /* SwiftDataModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataModelTests.swift; sourceTree = "<group>"; };
+		793C104A994368BB8C3FF49A /* ReceiptLineReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptLineReviewView.swift; sourceTree = "<group>"; };
+		7C78DAE8190CE82D6628100D /* NotificationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettingsView.swift; sourceTree = "<group>"; };
+		7DC9313AD2D72DDB7B4750F5 /* StorageScanPhotoThumbnail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanPhotoThumbnail.swift; sourceTree = "<group>"; };
+		7E77CEDBCB113031EBFA8543 /* PantrioCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantrioCommands.swift; sourceTree = "<group>"; };
+		7F290B7C5B071547499C335F /* PantrioShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantrioShortcuts.swift; sourceTree = "<group>"; };
+		7FDD29F5AF85031A16D7AFB1 /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
+		8193171933DCF5FAE745A8A2 /* ShoppingItemEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingItemEditorView.swift; sourceTree = "<group>"; };
+		819D0B36BF69B5F24C0CBD6A /* StorageScanCompletedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanCompletedView.swift; sourceTree = "<group>"; };
+		81E126107AC72042FC098808 /* BarcodeFlowModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeFlowModel.swift; sourceTree = "<group>"; };
+		94C1C77B5242DF8C754FC2F8 /* PhoneTabRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneTabRootView.swift; sourceTree = "<group>"; };
+		958880EE58DF7CFAA4E4364C /* ReceiptImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptImportView.swift; sourceTree = "<group>"; };
+		9698D699E5FD0D7E61817EAE /* StorageImageAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageImageAnalyzer.swift; sourceTree = "<group>"; };
+		9A36D21B58801EB8798BAE82 /* StorageScanProcessingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanProcessingView.swift; sourceTree = "<group>"; };
+		9DB5BB042DA807392AEB7EA8 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		9DCD09526097377A58504426 /* ReceiptFileLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptFileLoader.swift; sourceTree = "<group>"; };
+		A2E2820A1E33537F5EEA05F5 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		A38009896DC3A2F8BDD1B023 /* ReceiptReviewState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptReviewState.swift; sourceTree = "<group>"; };
+		A7F0E88C49E9A8530048491B /* SavedDateBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedDateBadge.swift; sourceTree = "<group>"; };
+		A9AA1D4FA7C50F2A7A11F0D5 /* ShoppingIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingIntents.swift; sourceTree = "<group>"; };
+		AA4ACA445B3FBAF47CDE31AC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		ABDA12C9270ACCEB2C48768B /* ReceiptReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptReviewView.swift; sourceTree = "<group>"; };
+		AC7064C3EAAC1B8DF90A73FA /* StorageScanImagePreparer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanImagePreparer.swift; sourceTree = "<group>"; };
+		ADB9F019FE9944BA9F38688E /* WidgetDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDataProvider.swift; sourceTree = "<group>"; };
+		B25D23E14E6879511DEF61AF /* InventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryView.swift; sourceTree = "<group>"; };
+		B34BB15F8648BA36D1E6ABE7 /* LiveBarcodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveBarcodeScannerView.swift; sourceTree = "<group>"; };
+		B39884F7D0D54273DFF08787 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B3E9F46F519F0B528275EA31 /* PantrioWidgetEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantrioWidgetEntry.swift; sourceTree = "<group>"; };
+		B3E9FE6B9A4D0B9315170304 /* VisionStorageEvidenceExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionStorageEvidenceExtractor.swift; sourceTree = "<group>"; };
+		B53163051C2E46C3C44B010C /* PantrioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantrioApp.swift; sourceTree = "<group>"; };
+		B6CDB6E5D160E013280D3C68 /* Pantrio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pantrio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7353713B7BFF91A4843106B /* PrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		B7D42451FF5ACE3AA6D3EEAE /* StorageScanIntelligenceStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanIntelligenceStatus.swift; sourceTree = "<group>"; };
+		BC2BCDC86B03225A1806DA0D /* ShoppingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingView.swift; sourceTree = "<group>"; };
+		BC46C908BF3A6A445D33C7D9 /* PurchaseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseDetailView.swift; sourceTree = "<group>"; };
+		BE23E8F0EC71AAD054B5C610 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		C1BCF1F927A71E3A9F07A0A4 /* InventoryAdjustmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryAdjustmentView.swift; sourceTree = "<group>"; };
+		C3381A03FA3161E085705344 /* SidebarRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarRootView.swift; sourceTree = "<group>"; };
+		C340EC4CBC11225FE823660E /* StorageScanError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanError.swift; sourceTree = "<group>"; };
+		C40125BBA1D5B121DE831E5B /* InventoryActionsMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryActionsMenu.swift; sourceTree = "<group>"; };
+		C4591F998A4952C2EB73C1BB /* EmptyFeatureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyFeatureView.swift; sourceTree = "<group>"; };
+		C4A8D717D4D265BFCB0B105A /* AppleStorageImageAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleStorageImageAnalyzer.swift; sourceTree = "<group>"; };
+		C4D242DBFD427F9983E6C6A3 /* MoveInventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoveInventoryView.swift; sourceTree = "<group>"; };
+		C7569B807BFCC35FDD76389D /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		CB1234B2393E16588DFE3582 /* FoodItemEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodItemEntity.swift; sourceTree = "<group>"; };
+		CC84BFDD3019212000CC80D3 /* PantryInterfaceVariations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantryInterfaceVariations.swift; sourceTree = "<group>"; };
+		CC84BFDF3019222700CC80D3 /* PantrioTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantrioTheme.swift; sourceTree = "<group>"; };
+		CD840FD9BA81F97421075178 /* NavigationIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationIntents.swift; sourceTree = "<group>"; };
+		D30F517316E0F807FEB94D7F /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		D3B48261D8344B6FBBE2F7E1 /* ProductLookupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductLookupService.swift; sourceTree = "<group>"; };
+		D52AC122361FA74DA3A68A60 /* StorageScanPhotoLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanPhotoLoader.swift; sourceTree = "<group>"; };
+		D657A6B359E16A6202A2FF90 /* ReceiptImagePreparer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptImagePreparer.swift; sourceTree = "<group>"; };
+		D99467D1DC005320E5152EC6 /* IntentDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentDataProvider.swift; sourceTree = "<group>"; };
+		DA080311C91973FB6136D39F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DAB13D57E2071ADF589AF7B0 /* ReceiptDocumentScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptDocumentScannerView.swift; sourceTree = "<group>"; };
+		DB77CC513A60DA145DECFFDC /* StorageScanCandidateEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanCandidateEditor.swift; sourceTree = "<group>"; };
+		DB8E3BC5A9813B015F2BC3EB /* SpendingCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpendingCharts.swift; sourceTree = "<group>"; };
+		DE7E890B83EEC1196D856DDB /* LowStockWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LowStockWidget.swift; sourceTree = "<group>"; };
+		DEC4EB5A6EA19BC299B84657 /* StorageScanFlowModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanFlowModel.swift; sourceTree = "<group>"; };
+		E0244D924C6A8E4BE0D21491 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E02A90D9643568EA39115CFB /* PantrioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PantrioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1D9D74813970297EF1E16CF /* PurchaseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseListView.swift; sourceTree = "<group>"; };
+		E71C90507EE7525A9470A6D9 /* PantrioReceiptShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PantrioReceiptShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7E0A9E363764CD613420E22 /* InventoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryViewModel.swift; sourceTree = "<group>"; };
+		EE4E9A547614C0E7BDB4AA8C /* InventoryTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryTableView.swift; sourceTree = "<group>"; };
+		EE732985F2F25E8BFE7B8736 /* InventoryIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryIntents.swift; sourceTree = "<group>"; };
+		F0811ECCC351B7C7338547CD /* PantrioWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantrioWidgetBundle.swift; sourceTree = "<group>"; };
+		F5CA8B6A85029594E9BC93D4 /* Pantrio-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Pantrio-macOS.entitlements"; sourceTree = "<group>"; };
+		FB7261BCB273BE96198668ED /* DataManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManagementView.swift; sourceTree = "<group>"; };
+		FDB4122541026BF802D39942 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C86C06E737A2123D76E2FABB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A4EB6CAEBF5AD917E22F01E /* PantrioCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD242D948D636EE96800B036 /* PantrioCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F115AF690239BFBFCB7B4DE6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FDA81A98941C348841BFEAE /* PantrioCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F26748C5453EEE5006F23BFE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBE668249A07333E8FB7B1F0 /* PantrioCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00C45FD35CB0F9C5F764F070 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B6CDB6E5D160E013280D3C68 /* Pantrio.app */,
+				4C47665D1BA4105DF9684DC4 /* PantrioWidgets.appex */,
+				E71C90507EE7525A9470A6D9 /* PantrioReceiptShare.appex */,
+				E02A90D9643568EA39115CFB /* PantrioTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		02C40C1A220CF46DE548AFE6 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				C7569B807BFCC35FDD76389D /* PaywallView.swift */,
+				54744DB01D3CF9AA017C378F /* StoreManager.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		03F71C690E7FA7737B2F055E /* Documentation */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Documentation;
+			sourceTree = "<group>";
+		};
+		0D441CAAD657E8423597033D /* PantrioWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				4CF896CC21116DF5B66679D6 /* ExpiringSoonWidget.swift */,
+				5434AB1D205F1C5EB8A49037 /* Info.plist */,
+				DE7E890B83EEC1196D856DDB /* LowStockWidget.swift */,
+				0EBDB7EC3C23985DF638E798 /* MonthlySpendingWidget.swift */,
+				F0811ECCC351B7C7338547CD /* PantrioWidgetBundle.swift */,
+				B3E9F46F519F0B528275EA31 /* PantrioWidgetEntry.swift */,
+				2963330FC78122D13E79E0B2 /* PantrioWidgets-macOS.entitlements */,
+				640D420C9955F3F84D2C8243 /* PantrioWidgets.entitlements */,
+				68E6ED1152AD39C547CABDEF /* QuickAddWidget.swift */,
+				1EFA719AC2644263CBA4183C /* ShoppingCountWidget.swift */,
+				53E28D9F04EEB96438F5EAAD /* WidgetComponents.swift */,
+				ADB9F019FE9944BA9F38688E /* WidgetDataProvider.swift */,
+			);
+			path = PantrioWidgets;
+			sourceTree = "<group>";
+		};
+		2C65B53F3DC157AF49EEFD17 /* AppIntents */ = {
+			isa = PBXGroup;
+			children = (
+				CB1234B2393E16588DFE3582 /* FoodItemEntity.swift */,
+				D99467D1DC005320E5152EC6 /* IntentDataProvider.swift */,
+				6D975278A686FA468FDCA1FE /* IntentEnums.swift */,
+				3AD7C719CA51D2418190F074 /* InventoryBatchEntity.swift */,
+				EE732985F2F25E8BFE7B8736 /* InventoryIntents.swift */,
+				CD840FD9BA81F97421075178 /* NavigationIntents.swift */,
+				7F290B7C5B071547499C335F /* PantrioShortcuts.swift */,
+				02E6F162F7F695860AF80B85 /* QueryIntents.swift */,
+				A9AA1D4FA7C50F2A7A11F0D5 /* ShoppingIntents.swift */,
+			);
+			path = AppIntents;
+			sourceTree = "<group>";
+		};
+		49DE84696ED81726D78EC64A /* PantrioTests */ = {
+			isa = PBXGroup;
+			children = (
+				6E14AC54F8BD920715A814C7 /* AppEntityIdentityTests.swift */,
+				1F31C851F33B1819E946B8B3 /* StoreKitEntitlementTests.swift */,
+				760321B8F0B80CA0AF45CBBB /* SwiftDataModelTests.swift */,
+				43C2310700D44241932CF31A /* StorageScanImportTests.swift */,
+			);
+			path = PantrioTests;
+			sourceTree = "<group>";
+		};
+		504298E7D4AC0EB935D435D9 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				9DB5BB042DA807392AEB7EA8 /* AboutView.swift */,
+				FB7261BCB273BE96198668ED /* DataManagementView.swift */,
+				6DEFA84F08CAB1A7D3B9FD6D /* ExportFileDocument.swift */,
+				6244B5BF22F3D9E7CBA9143F /* HouseholdSettingsView.swift */,
+				259D482455ABD08E46BA97D0 /* NotificationSettingsModel.swift */,
+				7C78DAE8190CE82D6628100D /* NotificationSettingsView.swift */,
+				B7353713B7BFF91A4843106B /* PrivacyView.swift */,
+				3AC150CB164292EBD3401571 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		539C66F2AE33F681386FBAB2 /* ManualEntry */ = {
+			isa = PBXGroup;
+			children = (
+				2FABCD15B0CFBDC08BD2E86D /* InventoryWriter.swift */,
+				008358A629B3E48A14BEE0D1 /* ManualEntryDraft.swift */,
+				31FF3069B43F6C0B2F598032 /* ManualEntryView.swift */,
+			);
+			path = ManualEntry;
+			sourceTree = "<group>";
+		};
+		5EACD1A2322C7E7A58876040 /* Receipt */ = {
+			isa = PBXGroup;
+			children = (
+				DAB13D57E2071ADF589AF7B0 /* ReceiptDocumentScannerView.swift */,
+				9DCD09526097377A58504426 /* ReceiptFileLoader.swift */,
+				D657A6B359E16A6202A2FF90 /* ReceiptImagePreparer.swift */,
+				958880EE58DF7CFAA4E4364C /* ReceiptImportView.swift */,
+				793C104A994368BB8C3FF49A /* ReceiptLineReviewView.swift */,
+				74C284B2F587C8184D386070 /* ReceiptProcessingModel.swift */,
+				50E8D4DBC107D0DF5F407C8C /* ReceiptPurchaseWriter.swift */,
+				A38009896DC3A2F8BDD1B023 /* ReceiptReviewState.swift */,
+				ABDA12C9270ACCEB2C48768B /* ReceiptReviewView.swift */,
+				744F1869DA743B76E1844F91 /* ReceiptSource.swift */,
+				6B8618FB10F5940BC50A6791 /* VisionReceiptOCR.swift */,
+			);
+			path = Receipt;
+			sourceTree = "<group>";
+		};
+		6748BA2AAE0137DCC021542E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				BE23E8F0EC71AAD054B5C610 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		693A55DE52802F5FEF20C6D5 /* Inventory */ = {
+			isa = PBXGroup;
+			children = (
+				C40125BBA1D5B121DE831E5B /* InventoryActionsMenu.swift */,
+				C1BCF1F927A71E3A9F07A0A4 /* InventoryAdjustmentView.swift */,
+				002FEDA2455ACE5A1B3C33D6 /* InventoryDetailView.swift */,
+				70676E5E3E365AADCA87E887 /* InventoryGridCard.swift */,
+				2A169852C9AF8F528FC9E453 /* InventoryMutationService.swift */,
+				643809C4C822EEA58D54C548 /* InventoryRow.swift */,
+				EE4E9A547614C0E7BDB4AA8C /* InventoryTableView.swift */,
+				B25D23E14E6879511DEF61AF /* InventoryView.swift */,
+				E7E0A9E363764CD613420E22 /* InventoryViewModel.swift */,
+				C4D242DBFD427F9983E6C6A3 /* MoveInventoryView.swift */,
+			);
+			path = Inventory;
+			sourceTree = "<group>";
+		};
+		6D4B3C52D87D8461E6C06CA8 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CFF230D3ACF842FE7195A3A3 /* Components */,
+				93930AF1530EEEE34F1FD5EE /* Formatting */,
+				8D00EFFD9FBACBEE8649DC5F /* Preview */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		818E2701B6C84C8D2ECF1F30 /* Purchases */ = {
+			isa = PBXGroup;
+			children = (
+				BC46C908BF3A6A445D33C7D9 /* PurchaseDetailView.swift */,
+				E1D9D74813970297EF1E16CF /* PurchaseListView.swift */,
+			);
+			path = Purchases;
+			sourceTree = "<group>";
+		};
+		84BC88F93E5F787F4545F301 /* Shopping */ = {
+			isa = PBXGroup;
+			children = (
+				19BA4700D88E327E652E94A4 /* ShoppingCheckoutView.swift */,
+				8193171933DCF5FAE745A8A2 /* ShoppingItemEditorView.swift */,
+				5778BD1741CC67411B47A1A8 /* ShoppingService.swift */,
+				BC2BCDC86B03225A1806DA0D /* ShoppingView.swift */,
+			);
+			path = Shopping;
+			sourceTree = "<group>";
+		};
+		8B7D0E5EFA4A1745A2423045 /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				011EAF5DE586C0B2543CFC2B /* InsightsView.swift */,
+				6EE5A7F41C71B7C090841492 /* InsightsViewModel.swift */,
+				DB8E3BC5A9813B015F2BC3EB /* SpendingCharts.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		8D00EFFD9FBACBEE8649DC5F /* Preview */ = {
+			isa = PBXGroup;
+			children = (
+				41CAC7F17811F7B4475B4C30 /* PreviewData.swift */,
+				CC84BFDD3019212000CC80D3 /* PantryInterfaceVariations.swift */,
+			);
+			path = Preview;
+			sourceTree = "<group>";
+		};
+		93930AF1530EEEE34F1FD5EE /* Formatting */ = {
+			isa = PBXGroup;
+			children = (
+				D30F517316E0F807FEB94D7F /* Formatters.swift */,
+			);
+			path = Formatting;
+			sourceTree = "<group>";
+		};
+		ACD23607AF097D2AC1352316 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7FDD29F5AF85031A16D7AFB1 /* AppConstants.swift */,
+				0F7D50163867A45F04B2FDD1 /* AppModel.swift */,
+				35A3F4FE1915422C7E7359D1 /* AppSection.swift */,
+				27934FDE750EDB4F1BF0F684 /* BootstrapView.swift */,
+				B53163051C2E46C3C44B010C /* PantrioApp.swift */,
+				7E77CEDBCB113031EBFA8543 /* PantrioCommands.swift */,
+				94C1C77B5242DF8C754FC2F8 /* PhoneTabRootView.swift */,
+				B39884F7D0D54273DFF08787 /* RootView.swift */,
+				C3381A03FA3161E085705344 /* SidebarRootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				BDC8C28BCAE080CED132DA0F /* PantrioApp */,
+				0D441CAAD657E8423597033D /* PantrioWidgets */,
+				D7C39D951C89F6A91E80F3C5 /* PantrioReceiptShare */,
+				49DE84696ED81726D78EC64A /* PantrioTests */,
+				C23108729D1809B8323E9806 /* Configuration */,
+				03F71C690E7FA7737B2F055E /* Documentation */,
+				AA4ACA445B3FBAF47CDE31AC /* README.md */,
+				ED2F3B048716C9DC7573911C /* Frameworks */,
+				00C45FD35CB0F9C5F764F070 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BDC8C28BCAE080CED132DA0F /* PantrioApp */ = {
+			isa = PBXGroup;
+			children = (
+				ACD23607AF097D2AC1352316 /* App */,
+				2C65B53F3DC157AF49EEFD17 /* AppIntents */,
+				C51DB3D000B180CC30FEB0D5 /* Features */,
+				F8D41E4B219D68B15D1E1A1D /* Resources */,
+				E1D0F10BAE508B3567311BE8 /* Services */,
+				6D4B3C52D87D8461E6C06CA8 /* Shared */,
+			);
+			path = PantrioApp;
+			sourceTree = "<group>";
+		};
+		C041FAC7664A1AB00C777810 /* StorageScan */ = {
+			isa = PBXGroup;
+			children = (
+				C4A8D717D4D265BFCB0B105A /* AppleStorageImageAnalyzer.swift */,
+				9698D699E5FD0D7E61817EAE /* StorageImageAnalyzer.swift */,
+				45C18411083D6C13A30B1B69 /* StoragePhotoCameraPicker.swift */,
+				DB77CC513A60DA145DECFFDC /* StorageScanCandidateEditor.swift */,
+				174E3F32F63FC59AB647D894 /* StorageScanCandidateRow.swift */,
+				5F9A6B6B00C22D2F10915517 /* StorageScanCaptureView.swift */,
+				819D0B36BF69B5F24C0CBD6A /* StorageScanCompletedView.swift */,
+				C340EC4CBC11225FE823660E /* StorageScanError.swift */,
+				DEC4EB5A6EA19BC299B84657 /* StorageScanFlowModel.swift */,
+				AC7064C3EAAC1B8DF90A73FA /* StorageScanImagePreparer.swift */,
+				B7D42451FF5ACE3AA6D3EEAE /* StorageScanIntelligenceStatus.swift */,
+				27F5BBE38BD958FC5562B1A5 /* StorageScanInventoryWriter.swift */,
+				D52AC122361FA74DA3A68A60 /* StorageScanPhotoLoader.swift */,
+				7DC9313AD2D72DDB7B4750F5 /* StorageScanPhotoThumbnail.swift */,
+				9A36D21B58801EB8798BAE82 /* StorageScanProcessingView.swift */,
+				2A2DD6BDE418DCC910DC9E36 /* StorageScanReviewView.swift */,
+				4327156F1A9054642B6BE023 /* StorageScanView.swift */,
+				B3E9FE6B9A4D0B9315170304 /* VisionStorageEvidenceExtractor.swift */,
+			);
+			path = StorageScan;
+			sourceTree = "<group>";
+		};
+		C23108729D1809B8323E9806 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				3459A9D1F731CCDBBBD62147 /* Pantrio.storekit */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		C51DB3D000B180CC30FEB0D5 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				FDE319952E0B0B9D7FFD6B80 /* Barcode */,
+				6748BA2AAE0137DCC021542E /* Home */,
+				8B7D0E5EFA4A1745A2423045 /* Insights */,
+				693A55DE52802F5FEF20C6D5 /* Inventory */,
+				539C66F2AE33F681386FBAB2 /* ManualEntry */,
+				818E2701B6C84C8D2ECF1F30 /* Purchases */,
+				5EACD1A2322C7E7A58876040 /* Receipt */,
+				504298E7D4AC0EB935D435D9 /* Settings */,
+				84BC88F93E5F787F4545F301 /* Shopping */,
+				02C40C1A220CF46DE548AFE6 /* Store */,
+				C041FAC7664A1AB00C777810 /* StorageScan */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		CFF230D3ACF842FE7195A3A3 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C4591F998A4952C2EB73C1BB /* EmptyFeatureView.swift */,
+				3A638B68599D5959E53B95B7 /* FoodSymbolView.swift */,
+				6A534D3E655996F184DEF3EB /* MetricCard.swift */,
+				140544F59A8EF8E151A8BB9E /* ProBadge.swift */,
+				0222E7D57A123F616652D486 /* QuantityText.swift */,
+				A7F0E88C49E9A8530048491B /* SavedDateBadge.swift */,
+				6F50B7063BD75B33CB21CB59 /* SectionCard.swift */,
+				CC84BFDF3019222700CC80D3 /* PantrioTheme.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		D7C39D951C89F6A91E80F3C5 /* PantrioReceiptShare */ = {
+			isa = PBXGroup;
+			children = (
+				DA080311C91973FB6136D39F /* Info.plist */,
+				1B432703207E59925EEE1F36 /* PantrioReceiptShare.entitlements */,
+				1062BFBBE222E68B50C1D76F /* ReceiptShareViewController.swift */,
+			);
+			path = PantrioReceiptShare;
+			sourceTree = "<group>";
+		};
+		E1D0F10BAE508B3567311BE8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6CC9C4FDC3A9A6B0ACE38EC1 /* ExpirationNotificationService.swift */,
+				53D853DAE4C35A728F1F66A9 /* PantrioBackupService.swift */,
+				155E06BC4445B2803F69E97D /* WidgetRefreshService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		ED2F3B048716C9DC7573911C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F8D41E4B219D68B15D1E1A1D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FDB4122541026BF802D39942 /* Assets.xcassets */,
+				E0244D924C6A8E4BE0D21491 /* Info.plist */,
+				A2E2820A1E33537F5EEA05F5 /* Localizable.xcstrings */,
+				F5CA8B6A85029594E9BC93D4 /* Pantrio-macOS.entitlements */,
+				6EF52CF3D5631E5F16D6B4B4 /* Pantrio.entitlements */,
+				68D4CC40E0A26D257A4978AC /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FDE319952E0B0B9D7FFD6B80 /* Barcode */ = {
+			isa = PBXGroup;
+			children = (
+				81E126107AC72042FC098808 /* BarcodeFlowModel.swift */,
+				2D45E5ECA8C4C5DE276666C8 /* BarcodeFlowView.swift */,
+				62D8C405E7F0620FD8ED3A0A /* BarcodeHistoryService.swift */,
+				55A129F40E12BE257F48E705 /* CameraPermission.swift */,
+				B34BB15F8648BA36D1E6ABE7 /* LiveBarcodeScannerView.swift */,
+				D3B48261D8344B6FBBE2F7E1 /* ProductLookupService.swift */,
+			);
+			path = Barcode;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A6609CC8685B17F5F513A3B /* PantrioReceiptShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B95C4BC769F6EB7237567CD5 /* Build configuration list for PBXNativeTarget "PantrioReceiptShare" */;
+			buildPhases = (
+				A1A8AABC70EE16E1FCDF27A4 /* Sources */,
+				F26748C5453EEE5006F23BFE /* Frameworks */,
+				04ED5750613B4706A233CDE1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PantrioReceiptShare;
+			packageProductDependencies = (
+				00A8A3C258A73CDAA728A5D0 /* PantrioCore */,
+			);
+			productName = PantrioReceiptShare;
+			productReference = E71C90507EE7525A9470A6D9 /* PantrioReceiptShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		29C7B681C8D62CBAC94D51C0 /* Pantrio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6999223B144664B5601B7EE0 /* Build configuration list for PBXNativeTarget "Pantrio" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+				13C906AACD273E0C001C3F1F /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FDC32DA41F590E2AF4A92198 /* PBXTargetDependency */,
+				3BDABB9715F108ED8F29869D /* PBXTargetDependency */,
+			);
+			name = Pantrio;
+			packageProductDependencies = (
+				0C6E0AF59B810D9F21D5ADD8 /* PantrioCore */,
+			);
+			productName = Pantrio;
+			productReference = B6CDB6E5D160E013280D3C68 /* Pantrio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7EC8F98B7A265120217712DE /* PantrioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 896302F3B0CBBDA7B3457F1A /* Build configuration list for PBXNativeTarget "PantrioTests" */;
+			buildPhases = (
+				B6F43314D0693B2B792DAE17 /* Sources */,
+				F115AF690239BFBFCB7B4DE6 /* Frameworks */,
+				2BD6B9B82414E6AB1198F133 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				06C748F29F9DCDA73C05EF01 /* PBXTargetDependency */,
+			);
+			name = PantrioTests;
+			packageProductDependencies = (
+				0EE81C650947449D9B4083F0 /* PantrioCore */,
+			);
+			productName = PantrioTests;
+			productReference = E02A90D9643568EA39115CFB /* PantrioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A5A0AA9F4FB5BC8D9254438A /* PantrioWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 62D728100A1F020E62824413 /* Build configuration list for PBXNativeTarget "PantrioWidgets" */;
+			buildPhases = (
+				85B53C7A615CCE39E04693F3 /* Sources */,
+				C86C06E737A2123D76E2FABB /* Frameworks */,
+				A0AD9CEC41780F670929E69C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PantrioWidgets;
+			packageProductDependencies = (
+				7768A3C2801E556DCC7E7A93 /* PantrioCore */,
+			);
+			productName = PantrioWidgets;
+			productReference = 4C47665D1BA4105DF9684DC4 /* PantrioWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					1A6609CC8685B17F5F513A3B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					29C7B681C8D62CBAC94D51C0 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					7EC8F98B7A265120217712DE = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					A5A0AA9F4FB5BC8D9254438A = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = FCBE72429C0B1B8B87DC8CC9 /* Build configuration list for PBXProject "Pantrio" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6C554EC031BD6B63BF46FD3A /* XCLocalSwiftPackageReference "Packages/PantrioCore" */,
+			);
+			productRefGroup = 00C45FD35CB0F9C5F764F070 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				29C7B681C8D62CBAC94D51C0 /* Pantrio */,
+				A5A0AA9F4FB5BC8D9254438A /* PantrioWidgets */,
+				1A6609CC8685B17F5F513A3B /* PantrioReceiptShare */,
+				7EC8F98B7A265120217712DE /* PantrioTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		04ED5750613B4706A233CDE1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BD6B9B82414E6AB1198F133 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF16DE40D6721474A7D49516 /* Pantrio.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0AD9CEC41780F670929E69C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22A4038630A9B77778174DB7 /* Assets.xcassets in Resources */,
+				DEEB20734AE64A22C59E011E /* Localizable.xcstrings in Resources */,
+				3B0A8F975F369019E49ACE48 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		85B53C7A615CCE39E04693F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B0B607D769E33F5032C6971 /* ExpiringSoonWidget.swift in Sources */,
+				3C495EFAE6A46939F8FAEECF /* LowStockWidget.swift in Sources */,
+				6A6D26A11521C41B568B1119 /* MonthlySpendingWidget.swift in Sources */,
+				D6D5D66D89153EC92D1AE291 /* PantrioWidgetBundle.swift in Sources */,
+				48B60A4F5639F67FFDC4C1DE /* PantrioWidgetEntry.swift in Sources */,
+				6919F2822FB1F6F41C9B454E /* QuickAddWidget.swift in Sources */,
+				1D87057C555DEFBB0A0A8AA1 /* ShoppingCountWidget.swift in Sources */,
+				6B9F5E97E64C7AAC9E8E0D4D /* WidgetComponents.swift in Sources */,
+				B88225CD123AB5636677961C /* WidgetDataProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19DC44B0D01B2F29C5199EFC /* AppConstants.swift in Sources */,
+				F73955AF3FCC9248ED839398 /* AppModel.swift in Sources */,
+				97C66E6E73C5733E7D39D0EB /* AppSection.swift in Sources */,
+				C4A4251932D89079897ACF85 /* BootstrapView.swift in Sources */,
+				B8BD4E84B70C1599EF2D683B /* PantrioApp.swift in Sources */,
+				F69413A651162F681A939202 /* PantrioCommands.swift in Sources */,
+				B967A59777935AB12DB2F0D5 /* PhoneTabRootView.swift in Sources */,
+				E6B7123FAB95EEF8A2D01FF3 /* RootView.swift in Sources */,
+				7E8228619D0CB76C2D25BB52 /* SidebarRootView.swift in Sources */,
+				08E29548110DDA8788EF3C50 /* FoodItemEntity.swift in Sources */,
+				013304BE5F850CC26937FD80 /* IntentDataProvider.swift in Sources */,
+				492FD6427F19834774726CF8 /* IntentEnums.swift in Sources */,
+				52DD34DC6BE7615EEE595CD0 /* InventoryBatchEntity.swift in Sources */,
+				AD998D232312AB264DD8E445 /* InventoryIntents.swift in Sources */,
+				D8FE1E2078C80C73BA9E6220 /* NavigationIntents.swift in Sources */,
+				E43C3C8FA9BC7016747E8CB5 /* PantrioShortcuts.swift in Sources */,
+				997109F095B41B0ECD364B86 /* QueryIntents.swift in Sources */,
+				0407A9D7D2952FBED62C0F18 /* ShoppingIntents.swift in Sources */,
+				683B492555D0FC44B96E0F19 /* BarcodeFlowModel.swift in Sources */,
+				9F1C500110E8B030DA64592C /* BarcodeFlowView.swift in Sources */,
+				D605389EE25C3030742F6528 /* BarcodeHistoryService.swift in Sources */,
+				1F8E47DFE4F95953DEB4899B /* CameraPermission.swift in Sources */,
+				744ABE9B695F956ABB344348 /* LiveBarcodeScannerView.swift in Sources */,
+				4D35420B59E61C7933809191 /* ProductLookupService.swift in Sources */,
+				FD063F5143DAAC3D7AF798FD /* HomeView.swift in Sources */,
+				775EAF5E94DA0E4EE4084DEB /* InsightsView.swift in Sources */,
+				91D0626C603F7FAB34982C28 /* InsightsViewModel.swift in Sources */,
+				6C7137422ABF3CFA7D84222D /* SpendingCharts.swift in Sources */,
+				E8C3C911A05FD8137D01E124 /* InventoryActionsMenu.swift in Sources */,
+				B899C7F3BC838BF55583784E /* InventoryAdjustmentView.swift in Sources */,
+				8F39A84DFA383B91136C8E69 /* InventoryDetailView.swift in Sources */,
+				12CFBFF18D1358D52704DD4A /* InventoryGridCard.swift in Sources */,
+				D7A3FBA7B849C3A975F6B1FC /* InventoryMutationService.swift in Sources */,
+				21862856A45D93F3797FC78C /* InventoryRow.swift in Sources */,
+				D6985A1BBDB877040733FE11 /* InventoryTableView.swift in Sources */,
+				65455D81317B75C21A5A2841 /* InventoryView.swift in Sources */,
+				393C64B85B163CF935DFE8D4 /* InventoryViewModel.swift in Sources */,
+				086B366CADB883615EFF16B4 /* MoveInventoryView.swift in Sources */,
+				67ACFB9F8573475CE9857934 /* InventoryWriter.swift in Sources */,
+				89E5F2C9253BA4E02772060E /* ManualEntryDraft.swift in Sources */,
+				BC39D0C0163DA0EFDA1C73C5 /* ManualEntryView.swift in Sources */,
+				35F44CCEC127B87207440E6B /* PurchaseDetailView.swift in Sources */,
+				EF32AA0CD05A7FC336A53DA9 /* PurchaseListView.swift in Sources */,
+				3ADC028F19C93814780760A4 /* ReceiptDocumentScannerView.swift in Sources */,
+				CBF2649E891C369BF7C6B07F /* ReceiptFileLoader.swift in Sources */,
+				E145B21B36C7F5BF786F2826 /* ReceiptImagePreparer.swift in Sources */,
+				05507C5235EBBBD5E1DC2C0E /* ReceiptImportView.swift in Sources */,
+				7C6CC409E3C6160C1C1EBD21 /* ReceiptLineReviewView.swift in Sources */,
+				991CC96136911381ADF263C6 /* ReceiptProcessingModel.swift in Sources */,
+				7E59E237DF6FC8E2DA3E0EAA /* ReceiptPurchaseWriter.swift in Sources */,
+				ECB90DB780D2ABD0D120578D /* ReceiptReviewState.swift in Sources */,
+				8503A16608E46C6E5CC95A3F /* ReceiptReviewView.swift in Sources */,
+				96A1EB0682F0D0BF97AC91F9 /* ReceiptSource.swift in Sources */,
+				35F8B046A531911C64E8A6E6 /* VisionReceiptOCR.swift in Sources */,
+				A23D2B555ABD85AEC68BF66A /* AboutView.swift in Sources */,
+				93106547D4FAEF3C3AC8C32F /* DataManagementView.swift in Sources */,
+				B213F2BE670BB86C9E8C61AD /* ExportFileDocument.swift in Sources */,
+				A4C20766C0F145C81EBEF2B6 /* HouseholdSettingsView.swift in Sources */,
+				B7CEA160CB96C480CB8AC6D3 /* NotificationSettingsModel.swift in Sources */,
+				08273221A0FC7D21E36EDA02 /* NotificationSettingsView.swift in Sources */,
+				4602D2171B86B91334115E44 /* PrivacyView.swift in Sources */,
+				3C3C96282A1D71DBB85D5A75 /* SettingsView.swift in Sources */,
+				7193780078DA988752F8A7E3 /* ShoppingCheckoutView.swift in Sources */,
+				F5CA0644FFA4BCDAACB798CC /* ShoppingItemEditorView.swift in Sources */,
+				99DC9D3BC5D9FE377F443055 /* ShoppingService.swift in Sources */,
+				CC84BFE03019222700CC80D3 /* PantrioTheme.swift in Sources */,
+				24021836E9B44676AFEDAD73 /* ShoppingView.swift in Sources */,
+				0404F03C1D66E3A8FF9323B8 /* PaywallView.swift in Sources */,
+				98988D37F9E02E81BCDCD5B9 /* StoreManager.swift in Sources */,
+				A61D70BF3980B539DB18C19F /* ExpirationNotificationService.swift in Sources */,
+				50FA102FEA40A7F535388E22 /* PantrioBackupService.swift in Sources */,
+				0E91AB4191DC8D6B366ADDF3 /* WidgetRefreshService.swift in Sources */,
+				6C7886A975AEDC26C33D3AD3 /* EmptyFeatureView.swift in Sources */,
+				8F12820677DC901C192ADF23 /* FoodSymbolView.swift in Sources */,
+				C54F488FE2294D84B9FB081D /* MetricCard.swift in Sources */,
+				6EC986781B8774512E6D26C6 /* ProBadge.swift in Sources */,
+				445E8CB8FE28DAAC27254B94 /* QuantityText.swift in Sources */,
+				92A0BD5C007023DAC5E759A5 /* SavedDateBadge.swift in Sources */,
+				BD7DCDBF2B3D4E81296F6D0E /* SectionCard.swift in Sources */,
+				1D045274F1982309F4268CA8 /* Formatters.swift in Sources */,
+				E836FB078F5CDDABD7A164E3 /* PreviewData.swift in Sources */,
+				3A1A030D7D6F18FD25FEEC19 /* AppleStorageImageAnalyzer.swift in Sources */,
+				6BBF0A2E90A60C98AAAA4589 /* StorageImageAnalyzer.swift in Sources */,
+				B40754147F2BA6EF1594E47E /* StoragePhotoCameraPicker.swift in Sources */,
+				F33F7903DDC59625CAF42CBE /* StorageScanCandidateEditor.swift in Sources */,
+				DE6F5F9B3CF8C7AA2CB908A2 /* StorageScanCandidateRow.swift in Sources */,
+				A0EAA0425F749F2DE52C0F4C /* StorageScanCaptureView.swift in Sources */,
+				DFDBE64DCDEDDE0DAD4041CC /* StorageScanCompletedView.swift in Sources */,
+				5FF94C03611B4199CDD17C20 /* StorageScanError.swift in Sources */,
+				095DF070764C7132AF83B880 /* StorageScanFlowModel.swift in Sources */,
+				7C0328729760E75F56F41E91 /* StorageScanImagePreparer.swift in Sources */,
+				5C12FA302F98AADBB63A801E /* StorageScanIntelligenceStatus.swift in Sources */,
+				B0CAD51708FD232BE84DF2B2 /* StorageScanInventoryWriter.swift in Sources */,
+				02ABBBBBA7353483BAFC2C2C /* StorageScanPhotoLoader.swift in Sources */,
+				F250B7F691A757E12829376B /* StorageScanPhotoThumbnail.swift in Sources */,
+				F6A6FBDC4D699992AE9F0982 /* StorageScanProcessingView.swift in Sources */,
+				909B842EF4B16F34C98AFEAB /* StorageScanReviewView.swift in Sources */,
+				F931F43ADE6ADCA0255D91CF /* StorageScanView.swift in Sources */,
+				CC84BFDE3019212000CC80D3 /* PantryInterfaceVariations.swift in Sources */,
+				C5659270DDEA34B6BEC48659 /* VisionStorageEvidenceExtractor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1A8AABC70EE16E1FCDF27A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DD1D55C056D4B923E702A9E /* ReceiptShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6F43314D0693B2B792DAE17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1CF241A9487E1709F7DA00D /* AppEntityIdentityTests.swift in Sources */,
+				247A316DC076CBAE7B6CF652 /* StoreKitEntitlementTests.swift in Sources */,
+				FD68747B587CA34E931C3E41 /* SwiftDataModelTests.swift in Sources */,
+				5E5F9CBEA90FC1C229DE1BF7 /* StorageScanImportTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		06C748F29F9DCDA73C05EF01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29C7B681C8D62CBAC94D51C0 /* Pantrio */;
+			targetProxy = 11809352A555BC659DD7F622 /* PBXContainerItemProxy */;
+		};
+		3BDABB9715F108ED8F29869D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = 1A6609CC8685B17F5F513A3B /* PantrioReceiptShare */;
+			targetProxy = 3A502082B595063AF04B10B8 /* PBXContainerItemProxy */;
+		};
+		FDC32DA41F590E2AF4A92198 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A5A0AA9F4FB5BC8D9254438A /* PantrioWidgets */;
+			targetProxy = E4E12A57622824EF09A3BD10 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		23FB2CAEB38545C3793097DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PantrioApp/Resources/Pantrio.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "PantrioApp/Resources/Pantrio-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PantrioApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Pantrio;
+				PRODUCT_NAME = Pantrio;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3CF6A4F2E05B3AAE7E2CBFEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PantrioApp/Resources/Pantrio.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "PantrioApp/Resources/Pantrio-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PantrioApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Pantrio;
+				PRODUCT_NAME = Pantrio;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4EB605AD2E4EE7316ACCD6DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PantrioWidgets/PantrioWidgets.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "PantrioWidgets/PantrioWidgets-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PantrioWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Pantrio.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		877A6BA951A2EA0025A2ABE8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		959134B361DD7E21ADEA3164 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B1CC708AA04CE03E50500D0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PantrioReceiptShare/PantrioReceiptShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PantrioReceiptShare/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.Pantrio.receipt-share";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B4343C19535B18410503AED7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PantrioTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pantrio.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pantrio";
+			};
+			name = Release;
+		};
+		E2657B9FA91DD4A55652006F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PantrioTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pantrio.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pantrio";
+			};
+			name = Debug;
+		};
+		EC67D5E0941452A31546C2BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PantrioReceiptShare/PantrioReceiptShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PantrioReceiptShare/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.Pantrio.receipt-share";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F4B7E5BA8E58CF01A465BB80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PantrioWidgets/PantrioWidgets.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "PantrioWidgets/PantrioWidgets-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88QL9VPLMY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PantrioWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Pantrio.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		62D728100A1F020E62824413 /* Build configuration list for PBXNativeTarget "PantrioWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4B7E5BA8E58CF01A465BB80 /* Debug */,
+				4EB605AD2E4EE7316ACCD6DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6999223B144664B5601B7EE0 /* Build configuration list for PBXNativeTarget "Pantrio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3CF6A4F2E05B3AAE7E2CBFEE /* Debug */,
+				23FB2CAEB38545C3793097DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		896302F3B0CBBDA7B3457F1A /* Build configuration list for PBXNativeTarget "PantrioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E2657B9FA91DD4A55652006F /* Debug */,
+				B4343C19535B18410503AED7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B95C4BC769F6EB7237567CD5 /* Build configuration list for PBXNativeTarget "PantrioReceiptShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC67D5E0941452A31546C2BE /* Debug */,
+				B1CC708AA04CE03E50500D0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FCBE72429C0B1B8B87DC8CC9 /* Build configuration list for PBXProject "Pantrio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				877A6BA951A2EA0025A2ABE8 /* Debug */,
+				959134B361DD7E21ADEA3164 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6C554EC031BD6B63BF46FD3A /* XCLocalSwiftPackageReference "Packages/PantrioCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PantrioCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		00A8A3C258A73CDAA728A5D0 /* PantrioCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C554EC031BD6B63BF46FD3A /* XCLocalSwiftPackageReference "Packages/PantrioCore" */;
+			productName = PantrioCore;
+		};
+		0C6E0AF59B810D9F21D5ADD8 /* PantrioCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C554EC031BD6B63BF46FD3A /* XCLocalSwiftPackageReference "Packages/PantrioCore" */;
+			productName = PantrioCore;
+		};
+		0EE81C650947449D9B4083F0 /* PantrioCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C554EC031BD6B63BF46FD3A /* XCLocalSwiftPackageReference "Packages/PantrioCore" */;
+			productName = PantrioCore;
+		};
+		7768A3C2801E556DCC7E7A93 /* PantrioCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C554EC031BD6B63BF46FD3A /* XCLocalSwiftPackageReference "Packages/PantrioCore" */;
+			productName = PantrioCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
